@@ -1,0 +1,149 @@
+/* Container for both sections */
+.Choose-payment-employers {
+  text-align: center;
+  height: 55vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.Choose-payment-options {
+  display: flex;
+  width: 100%;
+  align-items: center;
+  justify-content: center;
+  
+}
+
+.Choose-payment-options-img {
+  display: flex;
+  align-items: center;
+  height: 20%;
+  justify-content: center;
+  flex-direction: row;
+  gap: 20px;
+}
+
+.Choose-payment-options-para {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.Choose-payment-options-para p {
+  font-size: 0.85rem;
+  color: #383838;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.Choose-payment-logos {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.Choose-payment-logos img {
+  height: 30px;
+  object-fit: cover;
+}
+
+/* Top Employers Section */
+.Choose-top-employers {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  height: 50%;
+}
+
+.Choose-top-employers h2 {
+  font-size: 20px;
+  color: #811ae8;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+.Choose-employer-logos {
+  display: flex;
+  width: 100%;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden; /* Hide overflowing content */
+}
+
+.Choose-employer-logos-inner {
+  display: flex;
+  flex-wrap: nowrap; /* Prevent wrapping for marquee effect */
+  gap: 25px;
+  animation: marquee 10s linear infinite; /* Marquee animation */
+  white-space: nowrap;
+}
+
+.Choose-employer-logos-inner img {
+  height: 40px;
+}
+
+/* Marquee animation keyframes */
+@keyframes marquee {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+/* Pause animation on hover */
+.Choose-employer-logos-inner:hover {
+  animation-play-state: paused;
+}
+
+@media (max-width: 768px) {
+  .Choose-payment-options-img {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .Choose-payment-logos {
+    justify-content: center;
+    gap: 10px;
+  }
+
+  .Choose-employer-logos-inner {
+    gap: 20px;
+  }
+
+  .Choose-top-employers h2 {
+    font-size: 1rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .Choose-payment-employers{
+    height: 35vh;
+  }
+  
+
+
+  .Choose-payment-options-para p {
+    font-size: 0.9rem;
+  }
+
+  .Choose-payment-logos img {
+    height: 25px;
+    /* max-width: 60px; */
+  }
+
+  .Choose-top-employers h2 {
+    font-size: 0.9rem;
+  }
+
+  .Choose-employer-logos img {
+    height: 30px;
+    max-width: 60px;
+  }
+}

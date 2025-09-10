@@ -1,0 +1,333 @@
+.WorkHistory_container {
+  width: 100%;
+  /* padding: 30px 0px; */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: #ffffff;
+}
+
+/* Main Container */
+.WorkHistory_main {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  margin: auto;
+  padding: 0px 30px;
+}
+
+.WorkHistory_heading {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  width: 100%;
+}
+
+/* Go Back Link */
+.WorkHistory_goback {
+  font-size: 0.8rem;
+  color: blue;
+  cursor: pointer;
+  font-family: "poppins", sans-serif;
+  text-decoration: underline;
+  margin-bottom: 10px;
+}
+
+.WorkHistory_goback:hover {
+  color: #4a005a;
+}
+
+.WorkHistory_mainHead {
+  font-family: "DM Serif Display", serif;
+  font-size: 1.8rem;
+  color: #6d0eb2;
+  margin-bottom: 5px;
+  font-weight: 400;
+}
+
+.WorkHistory_Subhead {
+  font-family: "Poppins", sans-serif;
+  color: #0f0f0f;
+  font-size: 0.8rem;
+  margin-bottom: 20px;
+}
+
+/* Form Layout */
+.WorkHistory_form {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 15px;
+  width: 100%;
+}
+
+/* Input Group (Label + Input) */
+.WorkHistory_inputGroup {
+  display: flex;
+  flex-direction: column;
+}
+
+.WorkHistory_inputGroup label {
+  font-size: 0.7rem;
+  font-weight: 600;
+  text-align: left;
+  font-family: "poppins", sans-serif;
+  color: #202020;
+  font-weight: 500;
+  margin-bottom: 5px;
+}
+
+/* Input Fields */
+.WorkHistory_inputGroup input {
+  width: 100%;
+  padding: 12px;
+  color: #202124;
+  font-size: 0.8rem;
+  border: 1px solid #454545;
+  border-radius: 10px;
+  transition: border 0.3s ease-in-out;
+}
+
+.WorkHistory_inputGroup input:focus {
+  border-color: #5d0076;
+  outline: none;
+}
+
+/* Full Width Input */
+.WorkHistory_inputGroup input[name="startDate"],
+.WorkHistory_inputGroup input[name="endDate"] {
+  grid-column: span 1;
+}
+
+/* Checkbox Section */
+.WorkHistory_checkbox {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  grid-column: span 2;
+}
+
+.WorkHistory_checkbox input {
+  width: auto;
+  transform: scale(1.2);
+}
+
+.WorkHistory_checkbox label {
+  font-size: 14px;
+  color: #333;
+}
+
+/* Buttons */
+.WorkHistory_buttons {
+  display: flex;
+  width: 100%;
+  justify-content: flex-end;
+  gap: 15px;
+  margin-top: 30px;
+}
+
+/* Preview Button */
+.WorkHistory_preview-btn {
+  padding: 10px 40px;
+  border: none;
+  border-radius: 25px;
+  font-size: 0.9rem;
+  font-weight: 500;
+  cursor: pointer;
+  background: transparent;
+  border: 1px solid #6d0eb2;
+  color: #6d0eb2;
+  background: #ffffff;
+}
+
+/* Next Button */
+.WorkHistory_next-btn {
+  padding: 10px 40px;
+  border: none;
+  border-radius: 25px;
+  font-size: 0.9rem;
+  font-weight: 500;
+  cursor: pointer;
+  background: transparent;
+  border: 2px solid #6d0eb2;
+  color: #ffffff;
+  background: #6d0eb2;
+}
+
+/* Bottom Bar for Mobile */
+.WorkHistory_bottomBar {
+  display: none; /* Hidden by default, shown on mobile */
+}
+
+/* Popup styles */
+.Valid_no-experience-popup {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.Valid_popup-content {
+  background: white;
+  padding: 40px;
+  border-radius: 8px;
+  width: 450px;
+  text-align: center;
+  position: relative;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.Valid_popup-close {
+  position: absolute;
+  top: 10px;
+  right: 15px;
+  background: none;
+  border: none;
+  font-size: 18px;
+  font-weight: 600;
+  cursor: pointer;
+  color: #0e0e0e;
+}
+
+.Valid_popup-close:hover {
+  color: rgb(194, 42, 16);
+}
+
+.Valid_popup-content h3 {
+  font-size: 1.2rem;
+  margin-bottom: 10px;
+  color: #6d0eb2;
+  font-weight: 500;
+  letter-spacing: 0.51px;
+  font-family: "DM Serif Display", serif;
+}
+
+.Valid_popup-content p {
+  font-size: 0.8rem;
+  color: #606163;
+  font-family: "poppins", sans-serif;
+  margin-bottom: 20px;
+}
+
+.Valid_popup-add-btn {
+  background-color: #6d0eb2;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+  margin-bottom: 10px;
+  width: 100%;
+}
+
+.Valid_no-experience-link {
+  color: #007bff;
+  cursor: pointer;
+  font-size: 14px;
+  text-decoration: underline;
+}
+
+.Valid_no-experience-link:hover {
+  color: #0056b3;
+}
+
+/* Mobile */
+/* Mobile */
+@media screen and (max-width: 480px) {
+  .WorkHistory_main {
+    padding: 0px 10px;
+  }
+
+  .WorkHistory_heading {
+    align-items: flex-start;
+    text-align: left;
+    margin-bottom: 10px;
+    padding: 0;
+  }
+
+  .WorkHistory_form {
+    grid-template-columns: repeat(2, 1fr); /* Keep 2 columns for most inputs */
+  }
+
+  /* Make Job Title and Employer span full width */
+  .WorkHistory_inputGroup.jobTitleInput,
+  .WorkHistory_inputGroup.employerInput {
+    grid-column: span 2; /* Span both columns */
+  }
+
+  /* Hide Labels on Mobile */
+  .WorkHistory_inputGroup label {
+    display: none;
+  }
+
+  /* Adjust Input Fields for Mobile */
+  .WorkHistory_inputGroup input {
+    font-size: 0.65rem;
+    padding: 10px;
+  }
+
+  /* Hide Original Buttons on Mobile */
+  .WorkHistory_buttons {
+    display: none;
+  }
+
+  /* Show and Style Bottom Bar on Mobile */
+  .WorkHistory_bottomBar {
+    display: flex;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background: #ffffff;
+    border-top: 1px solid #e0e0e0;
+    padding: 10px;
+    box-shadow: 0px -2px 5px rgba(0, 0, 0, 0.1);
+    z-index: 1000;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .WorkHistory_bottomBarBtn {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 20px;
+    font-size: 0.85rem;
+    font-weight: 500;
+    cursor: pointer;
+    font-family: "Poppins", sans-serif;
+  }
+
+  .WorkHistory_nextBtnMobile {
+    background: #6d0eb2;
+    color: #ffffff;
+    width: 80%;
+  }
+}
+/* Tablet */
+@media screen and (min-width: 481px) and (max-width: 768px) {
+  .WorkHistory_main {
+    padding: 10px 0;
+    overflow: hidden;
+  }
+
+  .WorkHistory_form {
+    grid-template-columns: 1fr;
+  }
+
+  .WorkHistory_buttons {
+    justify-content: center;
+    gap: 10px;
+  }
+
+  /* Hide bottom bar on larger screens */
+  .WorkHistory_bottomBar {
+    display: none;
+  }
+}

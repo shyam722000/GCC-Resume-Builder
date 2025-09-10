@@ -1,0 +1,62 @@
+.resume-resumeContainerone {
+    width: 210mm;
+    height: 297mm;
+    overflow: hidden;
+    background-color: rgb(193, 70, 70);
+    margin: auto;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  }
+  
+  @media print {
+    .resume-container {
+      display: flex;
+      align-items: stretch;
+      width: 100vw;
+      height: 100vh;
+    }
+  }
+  
+  .capitalize h1,
+  .capitalize h2,
+  .capitalize h3 {
+    text-transform: capitalize;
+  }
+  
+  .uppercase h1,
+  .uppercase h2,
+  .uppercase h3 {
+    text-transform: uppercase;
+  }
+  
+  .GoaTemplate {
+    font-family: var(--font-family, Arial);
+    
+  }
+  
+  @media print {
+    .Goa-resume-section {
+      page-break-inside: avoid;
+      text-align: left !important;
+      
+      width: 100vw;
+     
+    }
+  
+    .page-break {
+      page-break-before: always;
+      display: block;
+      height: 20px;
+    }
+  
+    .GoaTemplate {
+      page-break-after: always;
+    }
+    #resumeContainer {
+      width: 100%;
+      min-height: 100vh;
+      margin: 0;
+      padding: 0;
+    }
+  }
+  
+  

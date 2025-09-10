@@ -1,0 +1,92 @@
+.delhi_sidebar-template {
+  background-color: var(--sidebar-bg-color, #ffffff);
+  padding: 20px 30px;
+  width: 40%;
+  /* height: fit-content; */
+  transition: background-color 0.3s ease-in-out;
+
+  min-height: 100%;
+}
+
+
+.delhi_profile-section {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 180px;
+  height: 180px;
+  margin: auto;
+}
+
+/* ====vector====== */
+
+.profile-bg-shape {
+  position: absolute;
+  /* width: 200px;  */
+  height: 240px;
+  z-index: 1;
+  bottom: -35px; 
+  left: -55px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.profile-svg {
+  width: 100%;
+  height: 100%;
+}
+
+.profile-bg-shape-2 {
+  position: absolute;
+  width: 240px;
+  height: 200px;
+  top: -54px;
+  left: -30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 0;
+  opacity: 0.8;
+}
+
+.profile-svg2 {
+  width: 100%;
+  height: 100%;
+}
+
+/* =============== */
+
+.delhi_profile-img {
+  width: 130px !important;
+  height: 130px !important;
+  border-radius: 50%;
+  object-fit: cover;
+  max-width: 130px;
+  clip-path: circle(50%);
+  max-height: 130px;
+  position: relative;
+  z-index: 2;
+}
+.profile-circle1 {
+  position: absolute;
+  width: 40px; 
+  height: 40px;
+  border-radius: 50%;
+  bottom: 20px; 
+  left: 35px;
+  z-index: 3;
+  opacity: 0.5;
+}
+
+.profile-circle {
+  position: absolute;
+  width: 45px; /* Adjust for size */
+  height: 45px;
+  /* background-color:#60c18c; */
+  border-radius: 50%;
+  top: 14px;
+  right: 25px;
+  z-index: 0;
+  opacity: 0.5;
+}

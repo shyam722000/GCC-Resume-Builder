@@ -1,0 +1,90 @@
+/* .resumeContainer {
+  width: 210mm;
+  height: 297mm;
+  overflow: hidden;
+  background-color: white;
+  margin: auto;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+} */
+
+.capitalize h1,
+.capitalize h2,
+.capitalize h3 {
+  text-transform: capitalize;
+}
+
+.uppercase h1,
+.uppercase h2,
+.uppercase h3 {
+  text-transform: uppercase;
+}
+
+.Tamilnad-template {
+  font-family: var(--font-family, Arial);
+  display: flex !important;
+  flex-direction: row !important;
+  align-items: stretch !important;
+  justify-content: space-between !important;
+  width: 100%;
+  /* height: 100%;  */
+  /* min-height: 100vh; */
+  overflow: hidden;
+  page-break-inside: avoid !important;
+
+}
+
+/* .content {
+  width: 60%;
+
+  margin-top: 45px;
+  margin-bottom: 45px;
+  page-break-before: avoid !important;
+  page-break-inside: avoid !important;
+} */
+.Tamilsidebar {
+  background-color: var(--sidebar-bg-color, #22405c);
+  width: 50%;
+  page-break-before: avoid !important;
+  page-break-inside: avoid !important;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  height: 100%;
+  /* height: 100%; */
+}
+
+
+@media print {
+  .Tamilsidebar {
+    height: auto !important;
+    display: block;
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    break-inside: avoid;
+    page-break-before: always;
+  }
+
+    .resume-section {
+      break-inside: avoid; /* Prevents breaking inside the section */
+      page-break-inside: avoid;
+       /* Alternative syntax for broader compatibility */
+      
+    }
+
+  .content {
+
+    page-break-before: auto !important;
+    page-break-inside: avoid !important;
+  }
+
+  #resumeContainer,
+  .Tamilnad-template {
+    display: block !important;
+    height: auto !important;
+    overflow: visible !important;
+    page-break-inside: avoid !important;
+  }
+
+
+}

@@ -1,0 +1,40 @@
+.mainlogout-button {
+  display: flex;
+  align-items: center;
+  padding: 5px 16px;
+  border: 1px solid white;
+  background: transparent;
+  color: white;
+  font-size: 0.8rem;
+  font-weight: bold;
+  border-radius: 8px;
+  cursor: pointer;
+  gap: 8px;
+  transition: all 0.3s ease-in-out;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Hover effect: button changes color smoothly */
+.mainlogout-button:hover {
+  /* background: white; */
+  color: #ff4d4d; /* Attractive red */
+  border-color: #ff4d4d;
+  transform: scale(1.05);
+  /* box-shadow: 0 0 10px rgba(255, 77, 77, 0.8); */
+}
+
+/* Icon animation */
+.logout-icon {
+  font-size: 20px;
+  transition: transform 0.3s ease-in-out;
+}
+
+.mainlogout-button:hover .logout-icon {
+  transform: rotate(360deg); /* Rotate icon on hover */
+}
+
+/* Click animation */
+.mainlogout-button:active {
+  transform: scale(0.95);
+}

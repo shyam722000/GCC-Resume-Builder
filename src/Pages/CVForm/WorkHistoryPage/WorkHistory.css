@@ -1,0 +1,296 @@
+.WorkHistory_container {
+  width: 100%;
+  padding: 30px 0px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: #ffffff;
+}
+
+/* section one */
+
+/* Main Container */
+.WorkHistoryIntro {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 1200px;
+  margin: auto;
+  height: 100%;
+  padding: 0 10px;
+}
+
+/* Upper Section: Contains Left (Text) & Right (Preview) */
+.WorkHistoryIntro_left {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  height: 70vh;
+}
+
+/* Left Side: Text Content (70% Width) */
+.WorkHistoryIntro_text {
+  flex: 7;
+  height: 60vh;
+  display: flex;
+  flex-direction: column;
+  padding-left: 20px; /* Add some spacing between text and preview */
+}
+
+.WorkHistoryIntro_content {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: left;
+  justify-content: center;
+  text-align: left;
+}
+
+.WorkHistoryIntro_goback {
+  font-size: 0.8rem;
+  color: blue;
+  cursor: pointer;
+  text-decoration: underline;
+  margin-bottom: 10px;
+}
+
+.WorkHistoryIntro_Heading {
+  font-family: "DM Serif Display", serif;
+  font-size: 1.8rem;
+  color: #6d0eb2;
+  margin-bottom: 20px;
+  font-weight: 400;
+}
+
+.WorkHistoryIntro_SubHeading {
+  font-family: "Poppins", sans-serif;
+  color: #0f0f0f;
+  font-size: 0.8rem;
+  margin-bottom: 20px;
+}
+
+.WorkHistoryIntro_secondSubheading {
+  font-family: "Poppins", sans-serif;
+  color: #6d0eb2;
+  font-weight: 600;
+  font-size: 0.8rem;
+  margin-bottom: 20px;
+}
+
+.WorkHistoryIntro_secondSubheading:hover {
+  text-decoration: underline;
+}
+
+.WorkHistoryIntro_preview {
+  flex: 3;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.WorkHistoryIntro_preview img {
+  width: 100%;
+  max-width: 200px;
+  border-radius: 10px;
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.5);
+}
+
+.WorkHistoryIntro_preview a {
+  margin-top: 10px;
+  color: #5d0076;
+  font-weight: 600;
+  font-size: 0.8rem;
+  font-family: "poppins", sans-serif;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.WorkHistoryIntro_preview a:hover {
+  text-decoration: underline;
+}
+
+/* Bottom Section: Buttons */
+.WorkHistoryIntro_buttons {
+  display: flex;
+  width: 100%;
+  justify-content: flex-end;
+  gap: 15px;
+  margin-top: 30px;
+}
+
+.WorkHistoryIntro_preview-btn {
+  border: 1px solid #6d0eb2;
+  color: #6d0eb2;
+  padding: 10px 25px;
+  font-family: "Poppins", sans-serif;
+  font-weight: 600;
+  border-radius: 25px;
+  font-size: 0.9rem;
+  cursor: pointer;
+  background: none;
+}
+
+.WorkHistoryIntro_next-btn {
+  background: #6d0eb2;
+  color: white;
+  padding: 10px 25px;
+  font-family: "Poppins", sans-serif;
+  font-weight: 600;
+  font-size: 0.9rem;
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+}
+
+/* Bottom Bar for Mobile */
+.WorkHistoryIntro_bottomBar {
+  display: none; /* Hidden by default, shown on mobile */
+}
+
+.ProfessionalSummary_previewModal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+}
+
+.ProfessionalSummary_previewContent {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  width: 500px;
+  box-shadow: 0px 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+.ProfessionalSummary_closeBtn {
+  background: red;
+  color: white;
+  font-size: 16px;
+  padding: 8px 12px;
+  cursor: pointer;
+  border-radius: 5px;
+  position: absolute;
+  right: 15px;
+  top: 15px;
+}
+
+.ProfessionalSummary_resumePreview {
+  width: 100%;
+  overflow: auto;
+}
+
+/* Mobile Devices */
+@media screen and (max-width: 480px) {
+  .WorkHistoryIntro_left {
+    flex-direction: column;
+    /* height: auto; */
+    padding: 0;
+  }
+
+  .WorkHistory_container {
+    padding: 10px 0px;
+    /* min-height: 100vh; */
+    overflow: hidden;
+    
+  }
+
+  .WorkHistoryIntro_text {
+    padding-left: 0;
+    height: auto;
+  }
+
+  .WorkHistoryIntro_preview {
+    display: none;
+  }
+
+  /* Hide Original Buttons on Mobile */
+  .WorkHistoryIntro_buttons {
+    display: none;
+  }
+
+  /* Show and Style Bottom Bar on Mobile */
+  .WorkHistoryIntro_bottomBar {
+    display: flex;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background: #ffffff;
+    border-top: 1px solid #e0e0e0;
+    padding: 10px;
+    box-shadow: 0px -2px 5px rgba(0, 0, 0, 0.1);
+    z-index: 1000;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+  }
+  .cvheadingbottombar{
+       display: flex;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background: #ffffff;
+    border-top: 1px solid #e0e0e0;
+    padding: 10px;
+    box-shadow: 0px -2px 5px rgba(0, 0, 0, 0.1);
+    z-index: 1000;
+    gap: 10px;
+    justify-content: space-around;
+    align-items: center;
+  }
+
+  .WorkHistoryIntro_bottomBarBtn {
+    padding: 10px 20px;
+    width: 80%;
+    border: none;
+    border-radius: 20px;
+    font-size: 0.95rem;
+    font-weight: 500;
+    cursor: pointer;
+    font-family: "Poppins", sans-serif;
+  }
+
+  .WorkHistoryIntro_nextBtnMobile {
+    background: #6d0eb2;
+    color: #ffffff;
+  }
+}
+
+/* Tablets */
+@media screen and (min-width: 481px) and (max-width: 768px) {
+  .WorkHistoryIntro_left {
+    flex-direction: column;
+    height: auto;
+  }
+
+  .WorkHistoryIntro_text {
+    padding-left: 0;
+    height: auto;
+  }
+
+  .WorkHistoryIntro_preview {
+    display: none;
+  }
+
+  .WorkHistoryIntro_buttons {
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+  }
+
+  /* Hide bottom bar on larger screens */
+  .WorkHistoryIntro_bottomBar {
+    display: none;
+  }
+}

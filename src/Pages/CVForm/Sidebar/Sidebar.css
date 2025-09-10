@@ -1,0 +1,297 @@
+.Form_sidebar {
+  width: 220px;
+  background-color: #6D0EB2;
+  color: white;
+  height: 100vh;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  position: relative;
+}
+
+.formsidebarlogo {
+  height: 23px;
+  width: 220px;
+  cursor: pointer;
+  transition: transform 0.3s ease, opacity 0.3s ease;
+}
+
+.formsidebarlogo:hover {
+  transform: scale(1.05);
+  opacity: 0.9;
+}
+
+.Form_logo {
+  font-size: 1.2rem;
+  font-weight: 400;
+  font-family: "DM Serif Display", serif;
+}
+
+.Form_sidebar-topmenu {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.Form_sidebar-menu {
+  list-style: none;
+  padding: 0;
+  font-family: "Poppins", sans-serif;
+  display: flex;
+  justify-content: center;
+  margin-top: 20px;
+  flex-direction: column;
+}
+
+.Form_sidebar-item {
+  display: flex;
+  align-items: center;
+  font-size: 0.8rem;
+  padding: 10px 0;
+  transition: 0.3s ease;
+  color: white;
+}
+
+.Form_step-number {
+  background-color: white;
+  color: #6D0EB2;
+  font-weight: bold;
+  border-radius: 50%;
+  width: 24px;
+  height: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-right: 10px;
+}
+
+.Form_sidebar-item.Form_active .Form_step-number {
+  background-color: yellow !important;
+  border-color: white !important;
+}
+
+.Form_sidebar-footer {
+  font-size: 0.6rem;
+  text-align: left;
+  width: 100%;
+}
+
+.Form_sidebar-footer a {
+  display: block;
+  color: rgb(208, 135, 18);
+  text-decoration: none;
+  margin-bottom: 5px;
+}
+
+.Form_sidebar-footer p {
+  margin-top: 10px;
+  opacity: 0.8;
+}
+
+.Form_sidebar-item.Form_disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.Form_sidebar-item.Form_disabled .Form_step-number {
+  background-color: #ccc !important;
+  color: #666 !important;
+}
+
+.Form_sidebar-mobile {
+  background-color: #6d0eb2;
+  color: white;
+  padding: 10px 20px;
+  font-family: "Poppins", sans-serif;
+  /* display: flex; */
+  display: none;
+  align-items: center;
+  flex-direction: row;
+  justify-content: space-between;
+  gap: 12px;
+  height: auto;
+  position: relative;
+}
+
+.Form_sidebar-mobile .Form_sidebar-item {
+  display: flex;
+  align-items: center;
+  font-size: 0.9rem;
+  cursor: pointer;
+}
+
+.Form_sidebar-mobile .Form_step-number {
+  background: white;
+  color: #6d0eb2;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: bold;
+  margin-right: 10px;
+}
+
+/* Popup styles */
+.Form_popup-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.3);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.Form_popup {
+  background: white;
+  border-radius: 10px;
+  padding: 30px;
+  width: 400px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  position: relative;
+}
+
+.Form_popup-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.Form_popup-header h3 {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #6d0eb2;
+  margin: 0;
+  font-family: "DM Serif Display", serif;
+  text-align: center;
+  flex: 1;
+}
+
+.Form_popup-close {
+  background: none;
+  border: none;
+  font-size: 1.5rem; /* Increased size for better visibility */
+  cursor: pointer;
+  color: #666;
+  transition: color 0.2s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.Form_popup-close:hover {
+  color: #333; /* Darker color on hover for better feedback */
+}
+
+.Form_popup p {
+  font-size: 1rem;
+  color: #666;
+  margin-bottom: 25px;
+  font-family: "Poppins", sans-serif;
+  text-align: center;
+}
+
+.Form_popup-buttons {
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+}
+
+.Form_popup-cancel {
+  background: white;
+  border: 1px solid #6d0eb2;
+  border-radius: 25px;
+  padding: 10px 20px;
+  cursor: pointer;
+  font-size: 0.9rem;
+  color: #6d0eb2;
+font-weight: 500;
+  transition: background 0.2s ease;
+}
+
+.Form_popup-cancel:hover {
+  background: #f0f0f0;
+}
+
+.Form_popup-confirm {
+  background: #6d0eb2;
+  border: none;
+  border-radius: 25px;
+  padding: 10px 20px;
+  cursor: pointer;
+  font-size: 0.9rem;
+  color: white;
+  transition: background 0.2s ease;
+}
+
+.Form_popup-confirm:hover {
+  background: #5b0c9a;
+}
+
+@media screen and (max-width: 768px) {
+  .Form_sidebar {
+    width: 100%;
+    height: auto;
+    align-items: center;
+    flex-direction: row;
+    padding: 10px;
+    justify-content: space-between;
+   
+  }
+
+  .Form_sidebar-topmenu {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+  }
+
+  .Form_sidebar-item.Form_active .Form_step-number {
+    background-color: rgb(255, 255, 255) !important;
+    border-color: white !important;
+  }
+
+  .Form_sidebar-menu {
+    flex-direction: row;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .Form_sidebar-item {
+    flex-direction: row;
+    font-size: 0.7rem;
+    align-items: center;
+  }
+
+  .Form_step-number {
+    width: 20px;
+    height: 20px;
+    font-size: 0.7rem;
+  }
+
+  .Form_sidebar-footer {
+    display: none;
+  }
+
+  .Form_popup {
+    width: 90%;
+    padding: 20px;
+  }
+
+  .Form_popup-header h3 {
+    font-size: 1.3rem;
+  }
+
+  .Form_popup p {
+    font-size: 0.9rem;
+  }
+}

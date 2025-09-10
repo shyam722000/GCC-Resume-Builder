@@ -1,0 +1,15 @@
+.experience-description p {
+    line-height: var(--description-line-height, 1.5);
+    margin: 0;
+  }
+  .experience-description ul {
+    line-height: var(--description-line-height, 1.5);
+  }
+  
+  .experience-description li {
+    line-height: var(--description-line-height, 1.5);
+  }
+  .experience-description {
+    line-height: var(--lineHeight, 1.2) !important;
+  }
+  

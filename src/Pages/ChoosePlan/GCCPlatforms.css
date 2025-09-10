@@ -1,0 +1,262 @@
+.Section3_gcc-platforms {
+  background: #ffffff;
+  padding: 25px;
+  text-align: center;
+  /* height: 100vh; */
+}
+
+.Section3_gcc-container {
+  max-width: 1100px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.Section3_gcc-text {
+  height: 20%;
+}
+
+.Section3_gcc-text h2 {
+  font-size: 2.5rem;
+  font-weight: bold;
+  color: #202124;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.Section3_gcc-text p {
+  font-size: 2.5rem;
+  font-weight: bold;
+  color: #202124;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.Section3_gcc-text .Section3_highlight {
+  background: #ECCDFF;
+  padding: 0px 25px;
+  border-radius: 35px;
+  font-family: Arial, Helvetica, sans-serif;
+  font-weight: 400;
+  color: #8000FF;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 2rem;
+}
+
+.Section3_highlight img {
+  height: 40px;
+  width: 40px;
+}
+
+.Section3_gcc-content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+  background: #fff2c6;
+  height: 70vh;
+  border-radius: 15px;
+}
+
+.Section3_gcc-left {
+  text-align: left;
+  max-width: 50%;
+  width: 40%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 30px;
+  justify-content: center;
+}
+
+.Section3_gcc-left-text {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  text-align: left;
+}
+
+.Section3_gcc-left p {
+  font-size: 2.5rem;
+  font-weight: bold;
+  color: #000;
+  line-height: 50px;
+}
+
+.Section3_gcc-btn-choose {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  gap: 10px;
+  align-items: center;
+  background: #811AE8;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 25px;
+  font-size: 0.85rem;
+  font-weight: 400;
+  cursor: pointer;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.Section3_gcc-btn-choose img {
+  height: 20px;
+  width: 20px;
+  margin-left: 10px;
+}
+
+.Section3_gcc-right {
+  width: 50%;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.Section3_gcc-right img {
+  max-width: 450px;
+  height: auto;
+}
+
+/* 🔹 Responsive Design 🔹 */
+
+/* Tablet View */
+@media (max-width: 1024px) {
+  .Section3_gcc-content {
+    flex-direction: column;
+    text-align: center;
+    gap: 30px;
+    padding: 20px;
+  }
+
+  .Section3_gcc-left {
+    align-items: center;
+    text-align: center;
+    width: 100%;
+    max-width: none;
+  }
+
+  .Section3_gcc-left-text p {
+    font-size: 2rem;
+    line-height: 40px;
+  }
+
+  .Section3_gcc-btn-choose {
+    font-size: 0.9rem;
+    padding: 10px 15px;
+  }
+
+  .Section3_gcc-right {
+    width: 100%;
+  }
+}
+
+/* Mobile View */
+@media (max-width: 768px) {
+  .Section3_gcc-text p {
+    font-size: 1.8rem;
+  }
+
+  .Section3_gcc-text .Section3_highlight {
+    font-size: 1.5rem;
+    padding: 5px 15px;
+  }
+
+  .Section3_highlight img {
+    height: 25px;
+    width: 25px;
+  }
+
+  .Section3_gcc-content {
+    flex-direction: column;
+    gap: 20px;
+    padding: 15px;
+  }
+
+  .Section3_gcc-left-text p {
+    font-size: 1.8rem;
+    line-height: 35px;
+  }
+
+  .Section3_gcc-btn-choose {
+    font-size: 0.85rem;
+    padding: 10px 15px;
+  }
+
+  .Section3_gcc-right img {
+    max-width: 80%;
+  }
+}
+
+/* Small Mobile Screens */
+@media (max-width: 480px) {
+  .Section3_gcc-text p {
+    font-size: 1.7rem;
+  }
+
+  .Section3_gcc-text .Section3_highlight {
+    font-size: 1.3rem;
+    padding: 5px 10px;
+  }
+
+  .Section3_highlight img {
+    height: 20px;
+    width: 20px;
+  }
+
+  .Section3_gcc-content {
+    background: #fff2c6;
+    height: 60vh;
+    border-radius: 15px;
+  }
+
+  .Section3_gcc-left {
+    width: 100%;
+    height: 100%;
+    align-items: flex-start;
+    gap: 30px;
+  }
+
+  .Section3_gcc-left-text {
+    justify-content: flex-start;
+    align-items: flex-start;
+  }
+
+  /* Ensure first p tag is on its own line */
+  .Section3_gcc-left-text p:first-child {
+    font-size: 1.5rem;
+    line-height: 30px;
+    width: 100%;
+  }
+  .Section3_gcc-left-text-second{
+    display: flex;
+    gap:5px;
+    align-items: center;
+  }
+
+  /* Make second and third p tags appear on the same line */
+  .Section3_gcc-left-text p:nth-child(2),
+  .Section3_gcc-left-text p:nth-child(3) {
+    font-size: 1.5rem;
+    line-height: 30px;
+    display: inline;
+    margin-right: 5px;
+  }
+
+  .Section3_gcc-btn-choose {
+    font-size: 0.8rem;
+    padding: 8px 12px;
+  }
+  .Section3_gcc-right{
+    /* background: #000; */
+  }
+
+  .Section3_gcc-right img {
+    max-width: 100%;
+  }
+}

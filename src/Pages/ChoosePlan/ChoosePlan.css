@@ -1,0 +1,136 @@
+.Choose-payment-page {
+  font-family: Arial, sans-serif;
+  color: #333;
+  overflow: visible;
+  text-align: center;
+  /* height: 100vh; */
+  height: auto;
+  background: rgb(242, 248, 255);
+  background: linear-gradient(
+    to bottom 90deg,
+    rgba(255, 255, 255, 1) 0%,
+    rgba(229, 242, 255, 1) 49%,
+    rgba(230, 243, 255, 1) 100%
+  );
+  /* padding-bottom: 40px; */
+  border-radius: 15px;
+  box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+}
+
+.Choose-pricing-intro {
+  margin-top: 20px;
+  /* border: 5px solid black; */
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  justify-content: center;
+}
+.Choose-pricing-intro-content {
+  width: 70%;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.Choose-pricing-intro-Textmain {
+  font-size: 3.5rem;
+  font-weight: bold;
+  color: #222;
+  letter-spacing: -3.5px;
+  font-family: Arial, Helvetica, sans-serif;
+  /* background: #000; */
+  line-height: 70px;
+}
+
+.Choose-tags {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-top: 10px;
+}
+
+.Choose-tags span {
+  background-color: #e0c3fc;
+  padding: 8px 15px;
+  border-radius: 15px;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+/* ======================================== */
+/* ========== RESPONSIVE STYLES ========== */
+/* ======================================== */
+
+/* Tablet Screens (768px and below) */
+@media (max-width: 768px) {
+  .Choose-header {
+    font-size: 1.3rem;
+    text-align: left;
+  }
+
+  .Choose-pricing-intro-content {
+    width: 90%;
+  }
+
+  .Choose-pricing-intro p {
+    font-size: 2.5rem;
+  }
+
+  .Choose-tags {
+    gap: 10px;
+  }
+
+  .Choose-tags span {
+    font-size: 0.9rem;
+    padding: 6px 12px;
+  }
+}
+
+/* Mobile Screens (480px and below) */
+@media (max-width: 480px) {
+  .Choose-payment-page {
+    /* padding: 1rem; */
+  }
+  .Choose-pricing-intro-Textmain {
+    font-size: 3.5rem;
+    font-weight: 600;
+    color: #222;
+    /* letter-spacing: 0px; */
+    letter-spacing: -1.2px;
+    font-family: Arial, Helvetica, sans-serif;
+    /* background: #000; */
+    line-height: 40px;
+    text-align: left;
+  }
+
+  .Choose-header {
+    font-size: 1.2rem;
+    text-align: left;
+  }
+
+  .Choose-pricing-intro-content {
+    width: 100%;
+  }
+
+  .Choose-pricing-intro p {
+    font-size: 2rem;
+  }
+  .Choose-pricing-intro {
+    padding: 1rem;
+  }
+
+  .Choose-tags {
+    /* gap: 8px; */
+    display: flex;
+    flex-direction: column;
+    width: fit-content;
+    text-align: left;
+  }
+
+  .Choose-tags span {
+    font-size: 0.8rem;
+    padding: 5px 10px;
+    width: fit-content;
+  }
+}

@@ -1,0 +1,235 @@
+@import url("https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&display=swap");
+
+.resume-parse-maindiv {
+  width: 100vw;
+  height: 100vh;
+  /* overflow-x: hidden; */
+  display: flex;
+  flex-direction: column;
+}
+
+/* Header Styles */
+
+
+.ResumeParse_logo {
+  font-weight: 500;
+  padding-left: 20px;
+  color: #6d0eb2;
+  font-size: 1.5rem;
+  font-family: "DM Serif Display", serif;
+}
+.resume-parsebelowmainsection {
+  display: flex;
+  /* border: 2px solid black; */
+  justify-content: center;
+}
+/* Main Container */
+.ResumeParse_container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #e6d1f2;
+  padding: 40px;
+  border-radius: 10px;
+  height: 100vh;
+  /* margin-bottom: 20px; */
+  width: 90%;
+  /* border: 1px solid black; */
+}
+.ResumeParse_title-wrapper {
+  display: flex;
+  align-items: center;
+}
+
+.ResumeParse_icon {
+  width: 40px; /* Adjust width based on GIF size */
+  height: 40px; /* Adjust height based on GIF size */
+  margin-right: 10px; /* Space between icon and title */
+}
+
+.ResumeParse_content {
+  flex: 1;
+  padding: 20px;
+  justify-content: flex-start;
+  text-align: left;
+  /* border: 1px solid black; */
+}
+
+.ResumeParse_title {
+  font-size: 2rem;
+  font-family: "DM Serif Display", serif;
+  color: #5c1cac;
+  font-weight: 400;
+}
+
+.ResumeParse_description {
+  font-size: 0.9rem;
+  color: #202124;
+  font-family: "Poppins", sans-serif;
+  margin-top: 10px;
+}
+
+/* Steps List */
+.ResumeParse_steps {
+  list-style: none;
+  padding: 0;
+
+  margin-top: 20px;
+}
+
+.ResumeParse_steps-header {
+  font-size: 0.9rem;
+  display: flex;
+  /* background: #000; */
+  flex-direction: row;
+  width: 100%;
+  font-family: "Poppins", sans-serif;
+  align-items: center;
+  margin: 12px 0;
+  color: #202124;
+}
+
+.ResumeParse_step-number {
+  background-color: #5c1cac;
+  color: white;
+  font-weight: bold;
+  border-radius: 50%;
+  width: 35px;
+  height: 35px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 16px;
+  margin-right: 15px;
+  flex-shrink: 0;
+}
+
+/* Continue Button */
+.ResumeParse_continue-button {
+  background-color: #5c1cac;
+  color: white;
+  border: none;
+  padding: 8px 34px;
+  font-size: 0.8rem;
+  border-radius: 25px;
+  cursor: pointer;
+  margin-top: 20px;
+}
+
+.ResumeParse_continue-button:hover {
+  background-color: #4a1391;
+}
+
+/* Resume Preview */
+.ResumeParse_preview {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+
+.ResumeParse_image {
+  width: 300px;
+  border-radius: 8px;
+}
+
+/* ================= RESPONSIVENESS ================= */
+
+/* Tablet View (768px and below) */
+@media (max-width: 1024px) {
+  .ResumeParse_container {
+    flex-direction: column;
+    text-align: center;
+    padding: 30px;
+  }
+
+  .ResumeParse_content {
+    padding: 10px;
+    text-align: center;
+  }
+
+  .ResumeParse_title {
+    font-size: 1.8rem;
+  }
+
+  .ResumeParse_description {
+    font-size: 0.85rem;
+  }
+
+  .ResumeParse_steps {
+    text-align: left;
+  }
+
+  .ResumeParse_steps li {
+    font-size: 0.85rem;
+    margin: 10px 0;
+  }
+
+  .ResumeParse_continue-button {
+    font-size: 16px;
+    padding: 10px 20px;
+  }
+
+  .ResumeParse_image {
+    width: 250px;
+  }
+}
+
+/* Mobile View (600px and below) */
+@media (max-width: 768px) {
+
+
+  .ResumeParse_logo {
+    font-size: 22px;
+    text-align: left;
+  }
+
+  .ResumeParse_container {
+    flex-direction: column;
+    padding: 20px;
+  }
+
+  .ResumeParse_content {
+    text-align: left;
+    padding: 10px;
+  }
+
+  .ResumeParse_title {
+    font-size: 1.6rem;
+  }
+
+  .ResumeParse_description {
+    font-size: 0.8rem;
+  }
+
+  .ResumeParse_steps {
+    text-align: left;
+    padding-left: 0;
+  }
+
+  .ResumeParse_steps li {
+    font-size: 0.8rem;
+    justify-content: left;
+  }
+
+  .ResumeParse_step-number {
+    width: 30px;
+    height: 30px;
+    font-size: 14px;
+    margin-right: 10px;
+  }
+
+  .ResumeParse_continue-button {
+    font-size: 14px;
+    padding: 8px 16px;
+    margin-bottom: 20px;
+  }
+
+  .ResumeParse_image {
+  display: none;
+  }
+  
+.ResumeParse_container{
+  height: auto;
+}
+}

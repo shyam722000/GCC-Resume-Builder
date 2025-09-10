@@ -1,0 +1,20 @@
+
+
+  .capitalize h1,
+  .capitalize h2,
+  .capitalize h3 {
+    text-transform: capitalize;
+  }
+  
+  .uppercase h1,
+  .uppercase h2,
+  .uppercase h3 {
+    text-transform: uppercase;
+  }
+  
+  .Dubai-template  {
+    font-family: var(--font-family, Arial);
+    display: flex;
+    flex-direction: column;
+  }
+  

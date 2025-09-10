@@ -1,0 +1,780 @@
+/* 🌐 General Container */
+.resume-design-container {
+  width: 100%;
+  height: 100vh;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+/* 🎯 Header Section - Fixed on top */
+.resume-design-overview-header {
+  width: 100%;
+  height: 8vh;
+  background-color: rgb(82, 14, 179);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 20px;
+  position: fixed;
+  top: 0;
+  z-index: 1000;
+}
+
+.resume-design-overview-header img {
+  height: 20px;
+  width: 160px;
+}
+
+.resume-design-user {
+  color: white;
+  font-size: 0.8rem;
+  font-weight: 600;
+  display: flex;
+  gap: 20px;
+  cursor: pointer;
+  align-items: center;
+}
+
+/* Main Content Area - Scrollable */
+.resume-final-design-body-container {
+  display: flex;
+  width: 100%;
+  margin-top: 8vh;
+  height: calc(100vh - 8vh);
+  overflow-y: auto;
+  position: relative;
+}
+
+/* 🖋️ Sidebar - Left Section */
+.resume-design-sidebar {
+  width: 15%;
+  min-width: 200px;
+  background-color: white;
+  border-right: 1px solid #e0e0e0;
+  padding: 20px 20px 0 20px;
+  height: 100%;
+  overflow-y: auto;
+}
+.mobile-menu-icon.hidden {
+  display: none !important;
+}
+/* Style for the menu icon in the header */
+.mobile-menu-icon-header {
+  display: none; /* Hidden by default on desktop */
+  cursor: pointer;
+  color: white; /* Matches header text color */
+}
+
+/* Show menu icon in mobile view */
+@media (max-width: 768px) {
+  .mobile-menu-icon-header {
+    display: block;
+  }
+
+  /* Hide the sidebar header's mobile menu icon since we now have one in the header */
+  .resume-design-sidebar-header .mobile-menu-icon {
+    display: none !important;
+  }
+}
+/* Mobile Sidebar Styles */
+@media (max-width: 768px) {
+  .resume-design-sidebar {
+    position: fixed;
+    top: 0;
+    right: 0;
+    width: 100vw;
+    height: 100vh;
+    transform: translateX(-100%);
+    transition: transform 0.3s ease-in-out;
+    z-index: 2000;
+    display: block;
+  }
+
+  .resume-design-sidebar.open {
+    left: 0;
+    transform: translateY(0);
+  }
+
+  /* Overlay when sidebar is open */
+  .resume-design-sidebar.open ~ .mobile-content {
+    filter: blur(2px);
+    pointer-events: none;
+  }
+}
+.resume-design-sidebar-header {
+  padding-top: 50px;
+  position: static;
+}
+
+/* Mobile Menu Icon */
+.mobile-menu-icon {
+  display: none;
+  position: fixed;
+  top: 10vh;
+  left: 10px;
+  z-index: 1200;
+  cursor: pointer;
+  color: #333;
+  padding: 10px;
+  background-color: none;
+  border-radius: 8px;
+  background: white;
+  width: 100%;
+}
+
+@media (max-width: 768px) {
+  .mobile-menu-icon {
+    display: block;
+  }
+}
+
+/* Mobile Sidebar Close Button */
+.mobile-sidebar-close {
+  display: none;
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  cursor: pointer;
+}
+
+.mobile-sidebar-close img {
+  width: 24px;
+  height: 24px;
+}
+
+@media (max-width: 768px) {
+  .mobile-sidebar-close {
+    display: block;
+  }
+}
+
+/* 🎨 Design Settings Section - Center */
+.resume-design-design {
+  width: 20%;
+  padding: 20px;
+  border-right: 1px solid #e1d9d9;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+
+  /* Scrollbar Styling */
+  scrollbar-width: thin; /* Firefox */
+  scrollbar-color: gray transparent; /* Firefox */
+}
+
+/* Chrome, Edge, and Safari */
+.resume-design-design::-webkit-scrollbar {
+  width: 8px;
+}
+
+.resume-design-design::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.resume-design-design::-webkit-scrollbar-thumb {
+  background-color: gray;
+  border-radius: 10px;
+}
+
+/* 🆕 Headline Capitalization */
+.resume-design-capitalization {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.resume-design-capitalization p {
+  font-size: 0.7rem;
+  font-family: "poppins";
+  color: #3f3f3f;
+  font-weight: 400;
+}
+
+.resume-design-capitalize-section {
+  display: flex;
+  flex-direction: row;
+  gap: 10px;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+}
+
+.capitalize-option {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  width: 33%;
+}
+
+.resume-design-capitalization button {
+  width: 100%;
+  height: 30px;
+  border-radius: 10px;
+  border: 1px solid rgb(179, 176, 176);
+  background-color: #eeeeee;
+  cursor: pointer;
+  font-size: 0.7rem;
+  font-weight: 500;
+  box-sizing: border-box;
+}
+
+.btn-uppercase.active,
+.btn-capitalize.active,
+.btn-normal.active {
+  background-color: #6d0eb2;
+  color: white;
+}
+
+.capitalize-label {
+  font-family: "poppins";
+  font-size: 0.6rem;
+  color: #3f3f3f;
+  text-align: center;
+  font-weight: normal;
+}
+
+/* 🎚️ Undo/Redo Section */
+.resume-design-undo-redo-btn-main {
+  width: 100%;
+  height: 41px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.resume-design-undo-redo-btn-sub {
+  display: flex;
+  gap: 10px;
+}
+
+.resume-design-undo-redo-btn {
+  width: 28px;
+  height: 28px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #f2f2f2;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.resume-design-undo-redo-btn img {
+  width: 13px;
+  height: 13px;
+}
+
+/* 💾 Saved Text */
+.resume-design-save-log {
+  color: #8c8c8c;
+  font-size: 0.7rem;
+  font-weight: 500;
+  font-family: "Inter", sans-serif;
+}
+
+/* 🎨 Color Selection */
+.resume-design-colours {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.resume-design-colours.dual-color .resume-design-colours-wrapper {
+  display: block;
+}
+
+.resume-design-colours.single-color .resume-design-colours-wrapper {
+  display: block; /* Changed from 'none' to show for single-color templates */
+}
+
+.resume-design-colours-main {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.resume-design-colours-name {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 5px;
+}
+
+.resume-design-colours-name p {
+  color: #3f3f3f;
+  font-size: 0.7rem;
+}
+
+.resume-design-colours-row1 {
+  display: flex;
+  justify-content: space-between;
+}
+
+.resume-design-colour-dodgerblue,
+.resume-design-colour-gray,
+.resume-design-colour-mediumseagreen,
+.resume-design-colour-orange,
+.resume-design-colour-skyblue,
+.resume-design-colour-royalblue,
+.resume-design-colour-orange2,
+.resume-design-colour-purple,
+.resume-design-colour-cyan,
+.resume-design-colour-gold {
+  width: 30px;
+  height: 30px;
+  border-radius: 8px;
+  border: 1px solid gray;
+  cursor: pointer;
+}
+
+.selected {
+  border: 2px solid rgb(132, 17, 117) !important;
+  transform: scale(1.1);
+}
+
+.resume-design-colours-wrapper {
+  position: relative;
+  cursor: pointer;
+  margin-top: 10px;
+  width: 130px;
+}
+
+.custom-color-display {
+  width: 40px;
+  height: 40px;
+  border: 1px solid #aaa;
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+.edit-icon {
+  color: #fff;
+  font-size: 16px;
+}
+
+.color-picker-dropdown {
+  position: absolute;
+  top: 40px;
+  left: 0;
+  background: white;
+  border: 1px solid #ddd;
+  padding: 12px;
+  border-radius: 8px;
+  z-index: 1000;
+  width: 180px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.color-label {
+  font-size: 14px;
+  margin: 10px 0 4px;
+  display: block;
+  color: #333;
+}
+
+.hex-input {
+  width: 130px;
+  padding: 6px;
+  margin-top: 4px;
+  margin-bottom: 12px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-family: monospace;
+}
+
+/* 🔡 Font Section */
+.resume-design-font-main {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.resume-desig-font-title p {
+  font-size: 0.7rem;
+  font-family: "poppins";
+  color: #3f3f3f;
+  font-weight: 400;
+}
+
+.resume-desig-font-select {
+  width: 100%;
+  height: 41px;
+  border-radius: 12px;
+  border: 0.5px solid gray;
+  padding-right: 10px;
+  padding-left: 10px;
+  font-size: 0.8rem;
+}
+
+/* 🎚️ Common Slider Section Styling */
+.resume-design-font-size,
+.resume-design-line-spacing {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+
+.resume-design-font-size p,
+.resume-design-line-spacing p {
+  color: #3f3f3f;
+  font-size: 0.7rem;
+  font-weight: 400;
+}
+
+/* 🎨 Common Slider Track */
+.font-size-slider,
+.line-spacing-slider {
+  width: 100%;
+  height: 6px;
+  background: #ccc;
+  border-radius: 4px;
+  outline: none;
+  -webkit-appearance: none;
+  appearance: none;
+  cursor: pointer;
+}
+
+/* 💜 Purple Slider Thumb (Webkit Browsers) */
+.font-size-slider::-webkit-slider-thumb,
+.line-spacing-slider::-webkit-slider-thumb {
+  width: 18px;
+  height: 18px;
+  background: purple;
+  border-radius: 50%;
+  cursor: pointer;
+  border: none;
+  -webkit-appearance: none;
+}
+
+/* 💜 Purple Slider Thumb (Firefox) */
+.font-size-slider::-moz-range-thumb,
+.line-spacing-slider::-moz-range-thumb {
+  width: 18px;
+  height: 18px;
+  background: purple;
+  border-radius: 50%;
+  cursor: pointer;
+  border: none;
+}
+
+/* 💜 Purple Slider Thumb (Internet Explorer) */
+.font-size-slider::-ms-thumb,
+.line-spacing-slider::-ms-thumb {
+  width: 18px;
+  height: 18px;
+  background: purple;
+  border-radius: 50%;
+  cursor: pointer;
+  border: none;
+}
+
+/* 🏃‍♂️ Optional: Hover effect for both sliders */
+.font-size-slider::-webkit-slider-thumb:hover,
+.line-spacing-slider::-webkit-slider-thumb:hover {
+  background: #9b4dcc;
+  transition: background 0.3s;
+}
+
+/* 🧩 Icon Style Section */
+.resuem-design-icon-main {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.resuem-design-icon-main p {
+  font-size: 0.7rem;
+  font-family: "poppins";
+  color: #3f3f3f;
+  font-weight: 400;
+}
+
+.resuem-design-icon-options {
+  display: flex;
+  gap: 12px;
+}
+
+.resuem-design-icon-option {
+  width: 40px;
+  height: 40px;
+  background-color: #f2f2f2;
+  border-radius: 12px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  border: 2px solid transparent;
+  transition: border 0.3s ease, background-color 0.3s ease;
+}
+
+.resuem-design-icon-option img {
+  width: 24px;
+  height: 24px;
+}
+
+.resuem-design-icon-option.active {
+  border-color: #6d0eb2;
+  background-color: white;
+}
+
+.resuem-design-icon-option:hover {
+  background-color: #e0e0e0;
+}
+
+/* 🗓️ Date Format Section */
+.resume-design-date-format {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.resume-design-date-format p {
+  font-size: 0.7rem;
+  font-family: "poppins";
+  color: #3f3f3f;
+  font-weight: 400;
+}
+
+.selected-format {
+  color: #6d0eb2;
+  font-weight: 500;
+  font-size: 0.7rem;
+}
+
+.date-format-dropdown {
+  width: 100%;
+  height: 45px;
+  border: 1px solid #e0e0e0;
+  border-radius: 12px;
+  padding: 0 12px;
+  font-size: 0.7rem;
+  color: #3f3f3f;
+  background-color: white;
+  appearance: none;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='12' height='8'><path fill='%236d0eb2' d='M6 8L0 0h12z'/></svg>");
+  background-repeat: no-repeat;
+  background-position: right 12px center;
+  background-size: 12px;
+  cursor: pointer;
+}
+
+.date-format-dropdown:hover,
+.date-format-dropdown:focus {
+  border-color: #6d0eb2;
+  outline: none;
+}
+
+/* 📑 Resume Overview Section - Right */
+.resume-design-resume-overview-main {
+  flex: 1;
+  background-color: transparent;
+  overflow-y: auto;
+  height: 100%;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+.resume-design-resume-overview-main::-webkit-scrollbar {
+  display: none;
+}
+
+.resume-design-resume-overview-mainconatiner {
+  display: flex;
+  flex-direction: column;
+}
+
+.resume-design-resume-overview-heder {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 15px;
+  padding: 5px;
+  overflow-x: auto;
+  overflow-y: hidden;
+  scrollbar-width: thin;
+  -ms-overflow-style: none;
+}
+
+.selectnew {
+  font-size: 0.7rem;
+  color: #4d4c4c;
+  font-weight: 500;
+}
+
+.resume-design-resume-overview-heder::-webkit-scrollbar {
+  display: none;
+}
+
+.selected-template {
+  border: 2px solid #6d0eb2 !important;
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.2);
+  transform: scale(1.05);
+  border-radius: 10px;
+}
+
+.resume-design-resume-template {
+  cursor: pointer;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+}
+
+.template-thumbnail {
+  width: 110px;
+  height: auto;
+  border-radius: 10px;
+  max-height: 140px;
+  object-fit: fill;
+}
+
+.templatenamecontainer {
+  display: flex;
+  justify-content: space-between;
+  flex-direction: row;
+  margin-bottom: 20px;
+  padding: 0 5px;
+}
+
+.templatenamecontainerNmae {
+  color: #3f3f3f;
+  font-size: 0.8rem;
+  font-family: "poppins";
+}
+
+.templatenamecontainerviewalltemplate {
+  color: blue;
+  font-size: 0.8rem;
+  font-family: "poppins";
+  display: flex;
+  cursor: pointer;
+  flex-direction: row;
+  text-decoration: underline;
+}
+
+.resume-design-resume-overview {
+  width: 100%;
+  padding: 0 20px;
+}
+
+/* 🎡 Scrollbar Customization */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-thumb {
+  background-color: #6d0eb2;
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+
+/* 🌐 Layout Containers */
+.desktop-content {
+  flex: 1;
+  display: flex;
+  width: 100%;
+}
+
+.mobile-content {
+  display: none;
+  width: 100%;
+}
+.custom-color-label {
+  font-size: 0.7rem;
+  font-weight: 500;
+  color: #4b5563;
+  margin-bottom: 4px;
+  text-transform: capitalize;
+}
+
+/* 🌐 Responsive Behavior */
+@media (max-width: 1024px) {
+  .resume-design-design {
+    width: 30%;
+  }
+  .resume-design-resume-overview-main {
+    width: 70%;
+  }
+  .resume-design-overview-header img {
+    width: 25%;
+  }
+}
+
+@media (max-width: 768px) {
+  .desktop-content {
+    display: none;
+  }
+  .mobile-content {
+    display: block;
+  }
+  .resume-final-design-body-container {
+    flex-direction: column;
+    overflow: auto;
+  }
+  .resume-design-design,
+  .resume-design-resume-overview-main {
+    width: 100%;
+  }
+  .resume-design-design {
+    margin-bottom: 100px;
+  }
+  .resume-design-overview-header img {
+    height: 20px;
+    width: 150px;
+  }
+  .resume-design-resume-overview-heder {
+    height: auto;
+  }
+  .resume-design-resume-overview {
+    padding: 20px;
+  }
+  .resume-design-capitalization button {
+    width: 100%;
+    height: 38px;
+    font-size: 0.75rem;
+  }
+  .resume-design-colours-row1 {
+    flex-wrap: wrap;
+    gap: 10px;
+    justify-content: flex-start;
+  }
+  .selectnew {
+    font-size: 0.7rem;
+  }
+  .resume-design-colour-dodgerblue,
+  .resume-design-colour-gray,
+  .resume-design-colour-mediumseagreen,
+  .resume-design-colour-orange,
+  .resume-design-colour-skyblue,
+  .resume-design-colour-royalblue,
+  .resume-design-colour-orange2,
+  .resume-design-colour-purple,
+  .resume-design-colour-cyan,
+  .resume-design-colour-gold {
+    width: 48px;
+    height: 48px;
+  }
+  .mobile-bottom-bar {
+    display: flex;
+  }
+  .selected-template {
+    border: 2px solid #6d0eb2 !important;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.2);
+    transform: scale(1.05);
+    border-radius: 10px;
+  }
+  .resume-design-resume-template {
+    min-width: 80px;
+    cursor: pointer;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+  }
+}

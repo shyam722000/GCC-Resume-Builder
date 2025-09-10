@@ -1,0 +1,425 @@
+/* Existing Styles (Unchanged) */
+.resume-full-page-loader {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 9999;
+}
+
+.resume-loader-content {
+  text-align: center;
+}
+
+.resume-loader-content p {
+  color: #6d0eb2;
+  font-size: 1.2rem;
+  margin-top: 1rem;
+}
+
+.resume-spinner {
+  width: 40px;
+  height: 40px;
+  border: 4px solid #ddd;
+  border-top: 4px solid #6d0eb2;
+  border-radius: 50%;
+  animation: resume-spin 1s linear infinite;
+  margin: 0 auto;
+}
+
+@keyframes resume-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Overall Layout */
+.dashboard-container {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+}
+
+/* Fixed Header */
+.dashboard-header {
+  width: 100%;
+  height: 8vh;
+  background-color: rgb(82, 14, 179);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: fixed;
+  top: 0;
+  z-index: 1000;
+  padding: 0 20px;
+}
+
+.dashboard-header img {
+  height: 20px;
+  width: 160px;
+}
+
+.dashboard-header-text {
+  color: white;
+  font-size: 1.8rem;
+  font-family: "DM Serif Display", serif;
+}
+
+.dashboard-user {
+  color: white;
+  font-size: 0.8rem;
+  font-weight: 600;
+  display: flex;
+  gap: 20px;
+  padding: 0 20px;
+  align-items: center;
+  cursor: pointer;
+}
+
+/* Main Layout */
+.dashboard-main {
+  display: flex;
+  height: calc(100vh - 8vh);
+  margin-top: 8vh;
+  position: relative;
+}
+
+/* Sidebar Styles */
+.dashboard-sidebar {
+  width: 15%;
+  min-width: 200px;
+  height: 100%;
+  background-color: white;
+  border-right: 1px solid #e0e0e0;
+  padding: 20px;
+  box-shadow: 1px 0 3px rgba(0, 0, 0, 0.1);
+  position: fixed;
+  top: 8vh; 
+  left: 0;
+  overflow-y: auto; /* Scrollable content */
+}
+
+/* Mobile Sidebar Styles */
+@media (max-width: 768px) {
+  .dashboard-sidebar {
+   position: fixed;
+    top: 0;
+    right: 0;
+    width: 100vw;
+    height: 100vh;
+    transform: translateX(-100%);
+    transition: transform 0.3s ease-in-out;
+    z-index: 2000;
+    display: block;
+  }
+
+  .dashboard-sidebar.open {
+transform: translateY(0);  }
+
+  /* Overlay when sidebar is open */
+  .dashboard-sidebar.open ~ .dashboard-content {
+    filter: blur(2px);
+    pointer-events: none;
+  }
+}
+
+/* Mobile Menu Icon */
+.mobile-menu-icondash {
+  display: none;
+  cursor: pointer;
+  z-index: 1200; /* Ensure it's above everything else */
+}
+
+/* Hide the menu icon when sidebar is open */
+.mobile-menu-icondash.hidden {
+  display: none !important;
+}
+
+@media (max-width: 768px) {
+  .mobile-menu-icondash {
+    display: flex;
+    align-items: center;
+    color: white; /* Match header text color */
+  }
+}
+
+/* Mobile Sidebar Close Button */
+.mobile-sidebar-close {
+  display: none;
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  cursor: pointer;
+  z-index: 1150; /* Above sidebar content but below menu icon */
+}
+
+.mobile-sidebar-close img {
+  width: 24px;
+  height: 24px;
+}
+
+@media (max-width: 768px) {
+  .mobile-sidebar-close {
+    display: block;
+  }
+}
+
+/* Content Area */
+.dashboard-content {
+  flex: 1;
+  margin-left: 250px;
+  overflow-y: auto;
+  padding: 20px;
+  position: relative;
+  z-index: 1000; /* Below sidebar and menu icon */
+}
+
+/* Dashboard Header Section */
+.dashboard-header-section {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+  padding: 20px 0;
+  gap: 10px;
+}
+
+.dashboard-header-main {
+  display: flex;
+  width: 100%;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.dashboard-title {
+  font-size: 1.8rem;
+  font-weight: 500;
+  color: #202120;
+  font-family: "poppins", serif;
+}
+
+/* Button */
+.create-new-btn {
+  background-color: #6d0eb2;
+  color: white;
+  border: none;
+  padding: 0px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+  height: 5vh;
+  font-size: 0.8rem;
+  font-family: "poppins", serif;
+}
+
+.create-new-btn:hover {
+  background-color: darkviolet;
+}
+
+.dashboard-header-resumetext {
+  width: 100%;
+  border-bottom: 1px solid gray;
+  color: #202120;
+  font-size: 0.85rem;
+  font-weight: 400;
+  font-family: "poppins", serif;
+}
+
+/* Resume List */
+.resume-list {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+/* Resume Cards */
+.resume-card {
+  width: 210px;
+  cursor: pointer;
+  border-radius: 10px;
+  box-shadow: 0px 2px 5px rgba(0, 0, 0, 0.1);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px;
+  gap: 10px;
+  text-align: center;
+  transition: transform 0.3s ease-in-out;
+  position: relative;
+  z-index: 900;
+}
+
+.resume-card:hover {
+  transform: scale(1.05);
+}
+
+.resume-card img {
+  width: 100%;
+  border-radius: 8px;
+}
+
+.resume-namecontainers {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  align-items: center;
+  flex-direction: row;
+  /* background: #000; */
+}
+
+.resume-header {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  align-items: center;
+  flex-direction: row;
+  /* background: #000; */
+}
+
+.resume-namecontainers p {
+  font-size: 0.6rem;
+  color: #202120;
+}
+
+.resume-namecontainers img {
+  width: 20px;
+  height: 20px;
+  cursor: pointer;
+}
+
+/* New Resume Card */
+.new-resume {
+  border: 1px dashed purple;
+  color: purple;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.new-resume span {
+  font-size: 3rem;
+}
+
+.new-resume p {
+  margin-top: 10px;
+  font-size: 1rem;
+}
+
+.resumeOptionsPopup-container {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  z-index: 1050; /* Above resume card but below sidebar */
+  background: white;
+  border-radius: 10px; 
+  width: 150px;
+  box-shadow: rgba(0, 0, 0, 0.19) 0px 10px 20px, rgba(0, 0, 0, 0.23) 0px 6px 6px;
+}
+
+.resumeOptionsPopup-list {
+  list-style: none;
+  padding: 10px 0;
+  margin: 0;
+}
+
+.resumeOptionsPopup-list li {
+  padding: 6px 16px;
+  cursor: pointer;
+  font-size: 0.7rem;
+  text-align: left;
+  color: #202124;
+  transition: background 0.2s;
+}
+
+.resumeOptionsPopup-list li:hover {
+  /* background-color: #f0f0f0; */
+  font-weight: 600;
+}
+
+.resumeOptionsPopup-deletes {
+  color: red;
+}
+
+@media (max-width: 768px) {
+  .dashboard-content {
+    margin-left: 0;
+    width: 100%;
+    margin-top: 10px;
+  }
+  .dashboard-title {
+    font-size: 1.3rem;
+    font-weight: 500;
+    color: #202120;
+    font-family: "poppins", serif;
+  }
+}
+
+@media (max-width: 768px) {
+  .dashboard-main {
+    flex-direction: column;
+    margin-top: 0;
+   
+  }
+
+  .dashboard-content {
+    margin-top: 8vh; /* Adjusted for header height */
+  }
+
+  .dashboard-header-resumetext {
+    font-size: 0.75rem;
+  }
+
+  .resume-list {
+    display: flex;
+    justify-content: space-between;
+    
+  }
+
+  .resume-card {
+    width: 45%;
+    max-width: 300px; 
+    padding: 8px;
+  }
+
+  .resume-namecontainers p {
+    font-size: 0.7rem;
+  }
+
+  .sidebar {
+    padding: 0 20px;
+  }
+
+  .resume-namecontainers img {
+    width: 18px;
+    height: 18px;
+  }
+
+  .new-resume p {
+    font-size: 0.9rem;
+  }
+
+  .resumeOptionsPopup {
+    width: 130px;
+    right: 5px;
+    top: 0 !important;
+  }
+
+  .card .resumeOptionsPopup-list li {
+    padding: red !important;
+    li li.card-list li {
+      background-color: red !important;
+  }
+
+  .dashboard-header {
+    width: 100%;
+    padding: 0 15px;
+  }
+  }
+}

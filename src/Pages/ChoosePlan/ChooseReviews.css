@@ -1,0 +1,256 @@
+.Choose-reviews-container {
+    text-align: center;
+    padding: 20px;
+    /* height: 100vh; */
+    background-color: #ffffff;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    
+  }
+  .Choose-reviews-heading-container{
+display: flex;
+flex-direction: column;
+  }
+  .Choose-reviews-heading-main {
+   font-size: 2.5rem;
+    font-weight: bold;
+    color: #000;
+    font-family: Arial, Helvetica, sans-serif;
+
+  }
+  
+  .Choose-highlight {
+    background: #ECCDFF;  /* Light purple background */
+    padding: 5px 15px;
+    border-radius: 35px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 400;
+    color: #8000FF;  /* Adjusted purple text */
+    display: inline-flex;  /* Ensures proper alignment */
+    align-items: center;
+    gap: 5px;  /* Spacing between the icon and text */
+    font-size: 2rem; /* Match the font size */
+}
+
+.Choose-highlight img{
+    height: 40px;
+    width: 40px;
+}
+  .choose-reviews-heading-subheading{
+  font-size: 2.5rem;
+    font-weight: bold;
+    color: #000;
+    font-family: Arial, Helvetica, sans-serif;
+  }
+  
+  .Choose-reviews-scroll {
+    display: flex;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    gap: 20px;
+    height: 90%;
+    width: 100%;
+    padding: 40px;
+    /* background: #000; */
+    white-space: nowrap;
+  }
+  
+  .Choose-review-card {
+    width: 55vw;  /* Ensure responsive width */
+    min-width: 300px;  /* Prevent cards from being too small */
+    max-width: 600px;  /* Prevent excessive width */
+    
+    background: #fff;
+    padding: 20px;
+    border-radius: 10px;
+box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+    scroll-snap-align: start;
+    transition: transform 0.3s ease-in-out;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 30px;
+    height: auto;  /* Allow dynamic height */
+    min-height: 200px;  /* Set a minimum height */
+}
+
+  .Choose-review-card:hover {
+    transform: scale(1.05);
+  }
+  
+  .Choose-review-header {
+    display: flex;
+    align-items: center;
+ 
+    justify-content: space-between;
+    gap: 20px;
+    /* border: 2px solid red; */
+    height: 25%;
+    width: 100%;
+  }
+  .Choose-review-img-container{
+    width: 30%;
+    display: flex;
+    justify-content: center;
+align-items: center;
+    height: 100%;
+    /* border: 2px solid red; */
+  }
+  .Choose-review-img {
+    width: 70px;
+    height: 70px;
+    /* border:1px solid black; */
+    border-radius: 50%;
+  }
+  .Choose-review-text-container{
+    height: 50%;
+    /* background: #000; */
+  }
+  
+  .Choose-review-text {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 0.8rem;
+    color: #000000;
+    text-align: left;
+    margin-top: 10px;
+    overflow: hidden;  /* Hide overflow to prevent scrolling */
+    display: -webkit-box;
+    -webkit-line-clamp: 5; /* Limit to 4 lines */
+    /* -webkit-box-orient: vertical; */
+    white-space: normal;
+  }
+  
+  .reviewname-role{
+    width: 70%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    /* border: 1px solid black; */
+    text-align: left;
+    justify-content: center;
+    align-items: flex-start;
+   
+  }
+  .reviewname-role-name{
+    font-size: 1rem;
+    font-weight: bold;
+    color: #000;
+  }
+  .reviewname-role-roles{
+    font-size: 0.75rem;
+    color: #373535;
+  }
+  .Choose-review-stars {
+    font-size: 16px;
+    color: rgb(233, 207, 62);
+    text-align: left;
+    opacity: 0.4;
+  }
+  
+  .Choose-review-date {
+    font-size: 12px;
+    color: rgb(14, 14, 14);
+    margin-top: 10px;
+    text-align: left;
+       opacity: 0.4;
+       font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif ;
+    
+  }
+  
+  /* Hide scrollbar */
+  .Choose-reviews-scroll::-webkit-scrollbar {
+    display: none;
+  }
+  
+
+/* 🛠 RESPONSIVENESS */
+@media (max-width: 1024px) {
+  .Choose-reviews-heading-main {
+      font-size: 2rem;
+  }
+
+  .choose-reviews-heading-subheading {
+      font-size: 2rem;
+  }
+
+  .Choose-highlight {
+      font-size: 1.8rem;
+  }
+
+  .Choose-reviews-scroll {
+      padding: 30px 10px;
+  }
+
+  .Choose-review-card {
+      width: 60vw;
+  }
+}
+
+@media (max-width: 768px) {
+  .Choose-reviews-container {
+      padding: 15px;
+  }
+
+  .Choose-reviews-heading-main {
+      font-size: 1.8rem;
+  }
+
+  .choose-reviews-heading-subheading {
+      font-size: 1.8rem;
+  }
+
+  .Choose-highlight {
+      font-size: 1.5rem;
+      padding: 3px 10px;
+  }
+
+  .Choose-highlight img {
+      height: 25px;
+      width: 25px;
+  }
+
+  .Choose-review-card {
+      width: 80vw;
+      min-width: 260px;
+  }
+}
+
+@media (max-width: 480px) {
+  .Choose-reviews-heading-main {
+      font-size: 1.7rem;
+  }
+
+  .choose-reviews-heading-subheading {
+      font-size: 1.5rem;
+  }
+
+  .Choose-highlight {
+      font-size: 1.3rem;
+  }
+
+  .Choose-highlight img {
+      height: 20px;
+      width: 20px;
+  }
+
+  .Choose-review-card {
+      width: 95vw;
+   height: 50vh;
+   /* padding: 0; */
+      min-width: 250px;
+  }
+
+  .Choose-review-text {
+      font-size: 0.85rem;
+  }
+
+  .reviewname-role-name {
+      font-size: 0.9rem;
+  }
+
+  .reviewname-role-roles {
+      font-size: 0.75rem;
+  }
+}

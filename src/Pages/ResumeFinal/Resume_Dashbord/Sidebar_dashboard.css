@@ -1,0 +1,84 @@
+.side-bar-second-main {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.side-bar-second-main-top-section {
+  width: 100%;
+  display: flex;
+  gap: 20px;
+  margin-bottom: 20px;
+  flex-direction: column;
+}
+
+.side-bar-second-main-full-name {
+  color: #202124;
+  font-size: 0.8rem;
+  text-align: left;
+}
+
+.side-bar-second-sections-main {
+  width: 100%;
+  height: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.side-bar-second-section {
+  width: 100%;
+  height: 40px;
+  box-shadow: -0.2409px 0.3613px 0.4342px -1.25px rgba(0, 0, 0, 0.18),
+    -0.9154px 1.3731px 1.6503px -2.5px rgba(0, 0, 0, 0.15889),
+    -4px 6px 7.2111px -3.75px rgba(0, 0, 0, 0.0625);
+  background-color: rgba(168, 168, 168, 0);
+  overflow: visible;
+  border-radius: 10px;
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  padding-left: 10px;
+  gap: 10px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.side-bar-second-section.active {
+  background-color: #6d0eb2;
+  color: white;
+  font-weight: bold;
+  box-shadow: rgba(0, 0, 0, 0.15) 0px 5px 15px;
+}
+
+.side-bar-second-section.active .side-bar-second-section-name p {
+  color: white;
+}
+
+.side-bar-second-section.active .dashboard-icon {
+  color: #ffffff;
+}
+
+.side-bar-second-section-icon {
+  width: 20px;
+  height: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.side-bar-second-section-icon .dashboard-icon {
+  width: 20px;
+  height: 20px;
+  color: #000000;
+}
+
+.side-bar-second-section-name p {
+  white-space: pre;
+  font-weight: 500;
+  font-family: "Inter", "Inter Placeholder", sans-serif;
+  color: #3f3f3f;
+  font-size: 0.75rem;
+  cursor: pointer;
+}

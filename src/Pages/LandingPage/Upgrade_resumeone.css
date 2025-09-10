@@ -1,0 +1,228 @@
+.Upgrade_container {
+  display: flex;
+  align-items: stretch; /* Ensures both sections have equal height */
+  justify-content: space-between;
+  gap: 35px;
+  padding: 10px; 
+  width: 100%;
+  height: 100%;
+  /* background: black; */
+}
+
+.Upgrade_left-section {
+  display: flex;
+  justify-content: space-between;
+  align-items: stretch; /* Ensures both child divs take full height */
+  gap: 20px;
+  width: 50%;
+  height: 100%;
+}
+
+.Upgrade_resume-feature-card {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 20px;
+  border-radius: 12px;
+  background: #f6f7fc;
+  box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+}
+.Upgrade_resume-feature-card-firstPara {
+  color: #202124;
+  font-size: 2.5rem;
+  text-align: left;
+  font-family: Arial;
+  font-weight: 700;
+  line-height: 56px;
+}
+.Upgrade_resume-feature-card-secondPara {
+  font-family: Arial;
+  font-weight: 400;
+  color: #202124;
+  font-size: 1rem;
+  text-align: left;
+}
+.Upgradeiconcontainer {
+  display: flex;
+  justify-content: flex-end;
+}
+.Upgrade_plus-icon {
+  width: 40px; /* Adjust size as needed */
+  height: 40px;
+  background-color: #8000ff; /* Purple color */
+  color: white;
+  font-size: 24px;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%; /* Makes it a circle */
+  box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1); /* Optional shadow */
+  cursor: pointer;
+}
+
+.Upgrade_rightcards {
+  /* flex: 1;  */
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 30px;
+  /* background: #000; */
+  width: 50%;
+}
+
+.Upgrade_purple-card {
+  background: #8000ff;
+  color: white;
+  padding: 10px;
+  border-radius: 8px;
+  /* height:50%; */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+.Upgrade_purple-card p {
+  color: #ffffff;
+  font-size: 2.5rem;
+  width: 70%;
+  text-align: left;
+  font-family: Arial;
+  font-weight: 700;
+  /* background: #000; */
+  line-height: 56px;
+}
+.Upgradeiconsection {
+  display: flex;
+  /* background: #000; */
+  width: 100%;
+  align-items: center;
+  justify-content: flex-end;
+}
+.Upgrade_resume-feature-badge {
+  background: #e8effc;
+  padding: 12px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: bold;
+  text-align: center;
+  color: #8000ff;
+  /* flex: 1; */
+  height: 40%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.Upgrade_resume-feature-badge p {
+  color: #8000ff;
+  font-size: 1.2rem;
+  /* background: #000; */
+  width: 70%;
+}
+
+.Upgrade_right-section {
+  width: 50%;
+  height: 100%;
+  /* padding-left: 20px; */
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  /* background: #000; */
+}
+.Upgrade_resume-border {
+  background: #ffd700;
+  padding: 40px 30px 0px 30px;
+  border-radius: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: 1;
+}
+
+
+
+
+/* ====== RESPONSIVE DESIGN ====== */
+
+/* Tablets (max-width: 1024px) */
+@media screen and (max-width: 1024px) {
+    .Upgrade_container {
+      flex-direction: column;
+      align-items: center;
+    }
+  
+    .Upgrade_left-section,
+    .Upgrade_rightcards,
+    .Upgrade_right-section {
+      width: 100%;
+    }
+  
+    .Upgrade_resume-feature-card-firstPara {
+      font-size: 1.8rem;
+      line-height: 42px;
+    }
+  
+    .Upgrade_resume-feature-card-secondPara {
+      font-size: 1rem;
+    }
+  
+    .Upgrade_purple-card p {
+      font-size: 1.8rem;
+      line-height: 42px;
+    }
+  
+    .Upgrade_resume-feature-badge p {
+      font-size: 0.9rem;
+    }
+  }
+  
+  /* Mobile (max-width: 768px) */
+  @media screen and (max-width: 768px) {
+    .Upgrade_container {
+      flex-direction: column;
+      align-items: center;
+      gap: 15px;
+      margin-top: -20px;
+      padding: 0px;
+      /* background: #000; */
+    }
+  
+    .Upgrade_left-section,
+    .Upgrade_rightcards,
+    .Upgrade_right-section {
+      width: 100%;
+    }
+  
+    .Upgrade_resume-feature-card {
+      padding: 12px;
+    }
+  
+    .Upgrade_resume-feature-card-firstPara {
+      font-size: 1.5rem;
+      line-height: 36px;
+    }
+  
+    .Upgrade_resume-feature-card-secondPara {
+      font-size: 0.9rem;
+    }
+  
+    .Upgrade_purple-card p {
+      font-size: 1rem;
+ line-height: 26px;   
+ }
+  
+    .Upgrade_resume-feature-badge p {
+      font-size: 0.8rem;
+    }
+  
+    .Upgrade_plus-icon {
+      width: 30px;
+      height: 30px;
+      font-size: 18px;
+    }
+  
+    .Upgrade_resume-border {
+      padding: 30px 20px 0px 20px;
+    }
+  }

@@ -1,0 +1,164 @@
+.resume-confirm-main {
+       width: 100vw;
+       height: 100vh;
+       display: flex;
+       flex-direction: column;
+     }
+     
+     .resume-confirm-heder {
+       height: 15vh;
+       display: flex;
+       align-items: center;
+     }
+     
+     .resume-confirm-body {
+       width: 100%;
+      
+       display: flex;
+       justify-content: center;
+       align-items: center;
+     }
+     
+     .resume-confirm-body-main {
+       width: 90%;
+       /* max-width: 1000px; */
+       background-color: #e9dbf4;
+       border-radius: 12px;
+       display: flex;
+       justify-content: center;
+       align-items: center;
+       flex-direction: column;
+       padding: 20px 20px;
+       gap: 24px;
+       margin-bottom: 20px;
+     }
+     
+     .resume-confirm-body-title p {
+       font-family: "DM Serif Display", serif;
+       color: #6d0eb2;
+       font-size: 2.2rem;
+       text-align: center;
+     }
+     
+     .resume-confirm-input-box-main {
+       width: 100%;
+       max-width: 700px;
+       background-color: white;
+       border-radius: 12px;
+       padding: 30px;
+       border: 1px solid #ccc;
+       display: flex;
+       justify-content: center;
+       align-items: center;
+       flex-direction: column;
+       gap: 20px;
+     }
+     
+     .resume-confirm-input-box-resume-icon img {
+       width: 100px;
+       height: 100px;
+     }
+     
+     .resume-confirm-input-box-title p {
+       font-family: "Poppins", sans-serif;
+       font-weight: 700;
+       color: #2b2d2f;
+       font-size: 1.2rem;
+       text-align: center;
+     }
+     
+     .resume-confirm-input-box-sub-title p {
+       font-family: "Poppins", sans-serif;
+       color: #555;
+       font-size: 1rem;
+       text-align: center;
+     }
+     
+     .resume-confirm-input-box-browes-btn {
+       width: 282px;
+       height: 3.5rem;
+       background-color: #6d0eb2;
+       border-radius: 28px;
+       display: flex;
+       justify-content: center;
+       align-items: center;
+       cursor: pointer;
+       transition: background-color 0.3s ease;
+     }
+     
+     .resume-confirm-input-box-browes-btn:hover {
+       background-color: #5a0a93;
+     }
+     
+     .resume-confirm-input-box-browes-btn p {
+       font-family: "Inter", sans-serif;
+       color: #ffffff;
+       font-size: 16px;
+       font-weight: 700;
+     }
+     
+     .resume-confirm-footer-main {
+       display: flex;
+       flex-direction: column;
+       align-items: center;
+       gap: 10px;
+     }
+     
+     .resume-confirm-footer-title p {
+       font-family: "Poppins", sans-serif;
+       color: #2b2d2f;
+       font-size: 16px;
+       text-align: center;
+     }
+     
+     .resume-confirm-footer-back-btn {
+       width: 166px;
+       height: 56px;
+       background-color: #ffffff;
+       border-radius: 28px;
+       border: 1px solid #d3d9de;
+       display: flex;
+       justify-content: center;
+       align-items: center;
+       cursor: pointer;
+       transition: background-color 0.3s ease;
+     }
+     
+     .resume-confirm-footer-back-btn:hover {
+       background-color: #f0f0f0;
+     }
+     
+     /* RESPONSIVENESS */
+     @media (max-width: 768px) {
+       .resume-confirm-body-title p {
+         font-size: 2rem;
+       }
+     
+       .resume-confirm-input-box-main {
+         width: 100%;
+         padding: 20px;
+       }
+     
+       .resume-confirm-input-box-browes-btn,
+       .resume-confirm-footer-back-btn {
+         width: 100%;
+       }
+     }
+     
+     @media (max-width: 480px) {
+       .resume-confirm-body-title p {
+         font-size: 1.5rem;
+       }
+     
+       .resume-confirm-input-box-title p,
+       .resume-confirm-input-box-sub-title p {
+         font-size: 0.9rem;
+       }
+     
+       .resume-confirm-input-box-browes-btn,
+       .resume-confirm-footer-back-btn {
+         width: 100%;
+         height: 48px;
+       }
+     }
+     

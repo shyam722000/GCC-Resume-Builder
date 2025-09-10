@@ -1,0 +1,111 @@
+#resumeContainer {
+  display: flex;
+  /* flex-direction: row; */
+  align-items: flex-start;
+  width: 100%;
+  /* max-width: 794px; */
+}
+
+.sidebar {
+  background-color: var(--sidebar-bg-color, #22405c);
+  width: 35%;
+
+  padding: 30px;
+  min-height: 1122px;
+}
+
+.content {
+  width: 65%;
+  padding: 20px 40px;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  min-height: 1122px;
+  /* gap: 5px; */
+  /* background:gray; */
+  /* margin-top: 30px; */
+  margin-bottom: 45px;
+  /* padding-bottom: 2.25rem; */
+  page-break-before: avoid !important;
+  page-break-inside: avoid !important;
+}
+
+.content > *:first-child {
+  margin-top: 0;
+}
+
+/* =====No sidebar============== */
+.contentone {
+  width: 100%;
+  padding: 20px 50px;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  min-height: 1122px;
+
+  margin-top: 30px;
+  margin-bottom: 45px;
+  page-break-before: avoid !important;
+  page-break-inside: avoid !important;
+}
+
+.contentone > *:first-child {
+  margin-top: 0;
+}
+/* ------------With sidebar------------------- */
+.contenttwo {
+  width: 65%;
+  padding: 0px 40px 40px 0px;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  min-height: 1122px;
+  /* gap: 5px; */
+  /* background:gray; */
+  /* margin-top: 30px; */
+  margin-bottom: 45px;
+  page-break-before: avoid !important;
+  page-break-inside: avoid !important;
+}
+
+.contenttwo > *:first-child {
+  margin-top: 0;
+}
+
+/* ================== */
+.resume-section {
+  break-inside: avoid;
+  padding-top: 15px;
+  padding-bottom: 15px;
+  page-break-inside: avoid;
+
+  /* border:1px solid black;  */
+}
+
+.experience-entry {
+  page-break-inside: avoid;
+}
+
+.description-wrapper {
+  page-break-inside: auto !important;
+  break-inside: auto !important;
+  orphans: 2;
+  widows: 2;
+}
+
+.description-block {
+  margin: 0;
+  padding: 0;
+  page-break-inside: auto !important;
+  break-inside: auto !important;
+}
+
+.print-page-break {
+  break-before: page;
+  page-break-before: always;
+}
+
+.print-page-break-avoid {
+  break-inside: avoid;
+  page-break-inside: avoid;
+}

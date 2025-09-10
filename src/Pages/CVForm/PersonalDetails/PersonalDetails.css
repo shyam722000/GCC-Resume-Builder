@@ -1,0 +1,427 @@
+/* Container */
+.PersonalDetails_container {
+  display: flex;
+  justify-content: space-between;
+  padding: 40px 20px;
+  background-color: #ffffff;
+  /* min-height: 100vh; */
+  width: 100%;
+}
+
+/* Left Section */
+.PersonalDetails_left {
+  width: 100%;
+  padding: 0 10px;
+}
+
+/* Heading Section */
+.PersonalDetails_headingContainer {
+  margin-bottom: 20px;
+}
+
+.PersonalDetails_goback {
+  font-size: 0.8rem;
+  color: blue;
+  font-family: "Poppins", sans-serif;
+  cursor: pointer;
+  font-weight: 500;
+  text-decoration: underline;
+}
+
+.PersonalDetails_goback:hover {
+  text-decoration: underline;
+}
+
+.PersonalDetails_heading {
+  font-family: "DM Serif Display", serif;
+  font-size: 1.8rem;
+  color: #6d0eb2;
+  font-weight: 400;
+}
+
+.PersonalDetails_subtext {
+  font-size: 14px;
+  color: #666;
+}
+
+/* Form and Preview Section */
+.PersonalDetails_formand_preview {
+  display: flex;
+  justify-content: space-between;
+  gap: 40px;
+}
+
+/* Form */
+.PersonalDetails_form {
+  width: 65%;
+}
+
+/* Input Group */
+.PersonalDetails_inputGroup {
+  display: flex;
+  gap: 20px;
+  margin-bottom: 10px;
+}
+
+.PersonalDetails_inputField {
+  flex: 1;
+}
+
+.PersonalDetails_inputField label {
+  display: block;
+  font-family: "Poppins", sans-serif;
+  font-size: 0.75rem;
+  font-weight: 500;
+  text-align: left;
+  color: #202020;
+}
+
+.PersonalDetails_inputField input,
+.PersonalDetails_inputField select {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #6d6d6d;
+  border-radius: 8px;
+  color: #202124;
+  font-size: 0.7rem;
+  font-family: "Poppins", sans-serif;
+}
+
+.PersonalDetails_inputField select {
+  appearance: none;
+  background-size: 12px;
+}
+
+/* Additional Information Section */
+.PersonalDetails_extraInfo {
+  margin-top: 20px;
+}
+
+.PersonalDetails_extraInfo p {
+  font-size: 0.8rem;
+  font-weight: 500;
+  margin-bottom: 10px;
+  color: #6d0eb2;
+}
+
+.PersonalDetails_infoButton {
+  background: none;
+  border: 1px solid #6d0eb2;
+  color: #6d0eb2;
+  padding: 6px 12px;
+  border-radius: 4px;
+  margin-right: 10px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.PersonalDetails_infoButton:hover {
+  background-color: #e6f0ff;
+}
+
+/* Right Preview Section */
+.PersonalDetails_right {
+  width: 30%;
+  text-align: center;
+}
+
+.PersonalDetails_preview_template img {
+  width: 100%;
+  max-width: 300px;
+  height: 70vh;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+}
+
+.PersonalDetails_changeTemplate {
+  color: #007bff;
+  cursor: pointer;
+  font-size: 14px;
+  margin-top: 10px;
+}
+
+.PersonalDetails_changeTemplate:hover {
+  text-decoration: underline;
+}
+
+/* Buttons Section */
+.PersonalDetails_buttons {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.PersonalDetails_nextBtnContainer {
+  display: flex;
+  flex-direction: row;
+  width: 30%;
+  justify-content: space-between;
+}
+
+.PersonalDetails_preview-btn {
+  padding: 10px 15px;
+  border: none;
+  width: 15%;
+  border-radius: 25px;
+  font-size: 1rem;
+  font-weight: 500;
+  cursor: pointer;
+  background: transparent;
+  border: 1px solid #6d0eb2;
+  color: #6d0eb2;
+}
+
+.PersonalDetails_preview-btn:hover {
+  background-color: #f0f0f0;
+}
+
+.PersonalDetails_nextBtn {
+  padding: 10px 15px;
+  border: none;
+  width: 35%;
+  border-radius: 25px;
+  font-size: 1rem;
+  font-weight: 500;
+  cursor: pointer;
+  background: #5a0ca6;
+  border: 2px solid #6d0eb2;
+  color: white;
+}
+
+.PersonalDetails_skipBtn {
+  color: #6d0eb2;
+  padding: 10px 15px;
+  border: none;
+  font-size: 0.9rem;
+  font-weight: 600;
+  border-radius: 25px;
+  cursor: pointer;
+  margin-left: 10px;
+  font-family: "Poppins", sans-serif;
+  border: 1px solid #6d0eb2;
+}
+
+/* Bottom Bar for Mobile */
+.PersonalDetails_bottomBar {
+  display: none; /* Hidden by default, shown on mobile */
+}
+
+/* Mobile Portrait (max-width: 480px) */
+@media screen and (max-width: 480px) {
+  .PersonalDetails_container {
+    flex-direction: column;
+    padding: 10px 0;
+    /* min-height: 100vh; */
+    overflow: hidden;
+  }
+
+  .PersonalDetails_formand_preview {
+    flex-direction: column;
+  }
+
+  .PersonalDetails_form {
+    width: 100%;
+  }
+
+  /* 2x2 Grid Layout for Input Groups */
+  .PersonalDetails_inputGroup {
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+
+  .PersonalDetails_inputField {
+    width: calc(50% - 5px); /* Two fields per row, accounting for gap */
+    box-sizing: border-box;
+  }
+
+  .PersonalDetails_inputField input,
+  .PersonalDetails_inputField select {
+    font-size: 0.65rem;
+    padding: 8px;
+  }
+
+  /* Hide Labels on Mobile */
+  .PersonalDetails_inputField label {
+    display: none;
+  }
+
+  .PersonalDetails_right {
+    width: 100%;
+    margin-top: 20px;
+  }
+
+  .PersonalDetails_preview_template img {
+    max-width: 100%;
+    height: auto;
+  }
+
+  /* Hide Original Buttons on Mobile */
+  .PersonalDetails_buttons {
+    display: none;
+  }
+
+  /* Show and Style Bottom Bar on Mobile */
+  .PersonalDetails_bottomBar {
+    display: flex;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background: #ffffff;
+    border-top: 1px solid #e0e0e0;
+    padding: 10px;
+    box-shadow: 0px -2px 5px rgba(0, 0, 0, 0.1);
+    z-index: 1000;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .PersonalDetails_bottomBarBtn {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 20px;
+    font-size: 0.85rem;
+    font-weight: 500;
+    cursor: pointer;
+    font-family: "Poppins", sans-serif;
+  }
+
+  .PersonalDetails_skipBtnMobile {
+    background: transparent;
+    border: 2px solid #6d0eb2;
+    color: #6d0eb2;
+  }
+
+  .PersonalDetails_nextBtnMobile {
+    background: #6d0eb2;
+    color: #ffffff;
+  }
+
+  .PersonalDetails_heading {
+    font-size: 1.5rem;
+  }
+
+  .PersonalDetails_subtext {
+    font-size: 0.8rem;
+  }
+
+  .PersonalDetails_infoButtons {
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    margin-bottom: 10px;
+  }
+
+  .PersonalDetails_infoButton {
+    padding: 8px 8px;
+    width: 25%;
+    font-size: 0.7rem;
+  }
+}
+
+/* Mobile Landscape & Small Tablets (481px to 768px) */
+@media screen and (min-width: 481px) and (max-width: 768px) {
+  .PersonalDetails_container {
+    flex-direction: column;
+    padding: 0;
+  }
+
+  .PersonalDetails_formand_preview {
+    flex-direction: column;
+  }
+
+  .PersonalDetails_form {
+    width: 100%;
+    
+  }
+
+  .PersonalDetails_inputGroup {
+    flex-direction: column;
+  }
+
+  .PersonalDetails_right {
+    width: 100%;
+    margin-top: 20px;
+  }
+
+  .PersonalDetails_preview_template img {
+    max-width: 100%;
+    height: auto;
+  }
+
+  .PersonalDetails_buttons {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 10px;
+  }
+
+  .PersonalDetails_preview-btn,
+  .PersonalDetails_nextBtn {
+    width: 100%;
+    margin-left: 0;
+  }
+
+  .PersonalDetails_heading {
+    font-size: 1.6rem;
+  }
+
+  .PersonalDetails_subtext {
+    font-size: 0.85rem;
+  }
+
+  /* Hide bottom bar on larger screens */
+  .PersonalDetails_bottomBar {
+    display: none;
+  }
+}
+
+/* Tablets & Small Laptops (769px to 1024px) */
+@media screen and (min-width: 769px) and (max-width: 1024px) {
+  .PersonalDetails_container {
+    flex-direction: column;
+    padding: 20px;
+  }
+
+  .PersonalDetails_formand_preview {
+    flex-direction: column;
+  }
+
+  .PersonalDetails_form {
+    width: 100%;
+  }
+
+  .PersonalDetails_inputGroup {
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+
+  .PersonalDetails_right {
+    width: 100%;
+    margin-top: 30px;
+    display: flex;
+    justify-content: center;
+  }
+
+  .PersonalDetails_preview_template img {
+    max-width: 80%;
+    height: auto;
+  }
+
+  .PersonalDetails_buttons {
+    flex-direction: row;
+    justify-content: space-between;
+    gap: 10px;
+  }
+
+  .PersonalDetails_preview-btn,
+  .PersonalDetails_nextBtn {
+    width: auto;
+  }
+
+  /* Hide bottom bar on larger screens */
+  .PersonalDetails_bottomBar {
+    display: none;
+  }
+}

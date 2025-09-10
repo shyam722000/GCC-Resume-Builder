@@ -1,0 +1,148 @@
+/* font-family: "DM Serif Display", serif; */
+/* font-family: "Poppins", serif; */
+@import url('https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&display=swap');
+
+.CVFlow_container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start; /* Keep header at top */
+    width: 100vw;
+    height: 100vh;
+    background-color: #ffffff;
+    overflow-x: hidden;
+  }
+  
+
+  
+  /* Centered Content */
+  .CVFlow_center {
+    display: flex;
+    /* flex-direction: column; */
+    align-items: center;
+    justify-content: center;
+    flex-grow: 1;
+    width: 100%;
+    text-align: center;
+    margin: 20px 0px;
+    /* padding-left: 20px; */
+    /* border: 2px solid black; */
+  }
+  
+  /* Section Title */
+  .CVFlow_title {
+    color: #5d268d;
+    font-size: 2rem;
+    font-family: "DM Serif Display", serif;
+
+    font-weight: 500;
+    margin-bottom: 20px;
+  }
+  
+  /* Content Box */
+  .CVFlow_content {
+    background-color: #efe1fc;
+    padding: 40px;
+    border-radius: 30px;
+    width: 90%;
+    /* max-width: 900px; */
+    text-align: center;
+  }
+  
+  /* Steps Layout */
+  .CVFlow_steps {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 40px;
+    justify-items: center;
+    margin-bottom: 30px;
+  }
+  
+  /* Individual Step */
+  .CVFlow_step {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    max-width: 200px;
+  }
+  .CVFlow_stepbutton{
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    justify-content: center;
+    /* text-align: center; */
+    max-width: 200px;
+    /* border: 2px solid black; */
+  }
+  
+  /* Icon Container */
+  .CVFlow_icon-container {
+    width: 70px;
+    height: 70px;
+    background: white;
+    border-radius: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+    margin-bottom: 10px;
+    padding: 20px;
+  }
+  
+  /* Icons */
+  .CVFlow_icon {
+    font-size: 32px;
+    color: #5d268d;
+  }
+  
+  /* Step Title */
+  .CVFlow_step h3 {
+    font-size: 16px;
+    font-weight: bold;
+    color: #5d268d;
+     
+    margin-bottom: 5px;
+  }
+  
+  /* Step Description */
+  .CVFlow_step p {
+    font-size: 0.8rem;
+    color: #5d268d;
+    opacity: 0.8;
+    font-family: "Poppins", serif;
+  }
+  
+  /* CTA Button */
+  .CVFlow_button {
+    background-color: #5d268d;
+    color: white;
+    border: none;
+    padding: 12px 34px;
+    font-size: 16px;
+    font-weight: bold;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-top: 20px;
+    transition: background-color 0.3s ease-in-out, transform 0.3s ease-in-out;
+  }
+  
+  .CVFlow_button:hover {
+    background-color: #4a1f73;
+    transform: scale(1.1); /* Zoom effect */
+  }
+
+  /* Responsive Design */
+  @media (max-width: 900px) {
+    .CVFlow_steps {
+      grid-template-columns: repeat(2, 1fr);
+    }
+  }
+  
+  @media (max-width: 600px) {
+    .CVFlow_steps {
+      grid-template-columns: repeat(1, 1fr);
+    }
+  }
+  

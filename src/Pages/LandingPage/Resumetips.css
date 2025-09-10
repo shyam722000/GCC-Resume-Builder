@@ -1,0 +1,292 @@
+.resumetips-container {
+  max-width: 1100px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  background: rgba(129, 26, 232, 1);
+  text-align: center;
+  padding-top: 60px;
+  padding-bottom: 60px;
+  border-radius: 24px;
+  margin-top: 35px;
+  height: auto;
+}
+
+.resumetip-grid-container {
+  width: 100%;
+  /* height: 50vh; */
+  /* padding: 0 100px; Adjusted padding */
+  padding-left: 100px;
+  display: flex;
+  flex-direction: row;
+  gap: 20px;
+  /* border: 2px solid red; */
+}
+
+.ResumeTip_upgraderesumegcc-text {
+  height: 20%;
+  /* border: 2px solid black; */
+}
+
+.ResumeTip_upgraderesumegcc-text h2 {
+  font-size: 2.5rem;
+  font-weight: bold;
+  color: #202124;
+  font-family: Arial, Helvetica, sans-serif;
+}
+.ResumeTip_upgraderesumegcc-text p {
+  font-size: 2.5rem;
+  font-weight: bold;
+  color: #ffffff;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.ResumeTip_upgraderesumegcc-text .ResumeTip_upgraderesumehighlight-upgrade {
+  background: #eccdff; /* Light purple background */
+  padding: 0px 25px;
+  border-radius: 35px;
+  font-family: Arial, Helvetica, sans-serif;
+  font-weight: 400;
+  color: #8000ff; /* Adjusted purple text */
+  display: inline-flex; /* Ensures proper alignment */
+  align-items: center;
+  gap: 5px; /* Spacing between the icon and text */
+  font-size: 2rem; /* Match the font size */
+}
+
+.ResumeTip_upgraderesumehighlight-upgrade img {
+  height: 30px;
+  width: 30px;
+}
+
+.resumetip-grid-box-left {
+  width: 60%;
+  /* height: 95%; */
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  justify-content: space-between;
+  /* background: #000; */
+}
+
+
+.resumetip-gridboxes {
+  width: 100%;
+  height: auto;
+  display: flex;
+  gap: 20px;
+  justify-content: space-between;
+  /* background: #bf5b5b; */
+}
+
+.resumetip-card-left {
+  width: 40%;
+  height: auto;
+  padding: 25px 20px;
+  background: rgba(255, 255, 255, 1);
+  border-radius: 24px;
+  display: flex;
+  gap: 20px;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.resumetip-card-left-inner {
+  width: 90%;
+  height: auto;
+  text-align: left;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 10px;
+}
+
+.resumetip-card-left-inner-title {
+  font-family: Arial;
+  font-weight: 700;
+  font-size: 1.4rem;
+  /* line-height: 26px; */
+  color: #202124;
+
+}
+
+.resumetip-card-left-inner-content p {
+  font-family: Arial;
+  font-weight: 200;
+  font-size: 1rem;
+  color: #202124;
+
+}
+.resumetip-card-left-inner img {
+  width: 20px;
+  height: 20px;
+}
+
+.resumetip-card-right {
+  width: 58%;
+  height: 100%;
+  background: rgba(255, 255, 255, 1);
+  border-radius: 24px;
+  display: flex;
+  gap: 20px;
+  flex-direction: column;
+  padding: 20px;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.resumetip-grid-box-right {
+  /* background: #000; */
+  /* flex: 1; */
+  /* height: 100%; */
+  /* border: 1px solid black; */
+  background-color: cover;
+  width: 40%;
+  align-items: center;
+  display: flex;
+}
+.resumetip-grid-box-right img {
+  height: 100%;
+}
+
+/* ========================== RESPONSIVENESS ========================== */
+
+/* Tablets (max-width: 1024px) */
+@media screen and (max-width: 1024px) {
+  .resumetip-grid-container {
+    flex-direction: column;
+    align-items: center;
+    padding: 0 50px;
+  }
+
+  .resumetip-grid-box-left,
+  .resumetip-grid-box-right {
+    width: 100%;
+  }
+
+  .resumetip-card-left,
+  .resumetip-card-right {
+    width: 100%;
+  }
+
+  .ResumeTip_upgraderesumegcc-text h2 {
+    font-size: 2rem;
+  }
+
+  .ResumeTip_upgraderesumegcc-text p {
+    font-size: 2rem;
+  }
+
+  .ResumeTip_upgraderesumehighlight-upgrade {
+    font-size: 1.6rem;
+  }
+}
+
+/* Mobile (max-width: 768px) */
+@media screen and (max-width: 768px) {
+  .resumetips-container {
+    padding: 40px 20px;
+  }
+
+  .resumetip-grid-container {
+    flex-direction: column;
+    padding: 0 20px;
+    gap: 15px;
+  }
+
+  .ResumeTip_upgraderesumegcc-text h2 {
+    font-size: 1.8rem;
+  }
+
+  .ResumeTip_upgraderesumegcc-text p {
+    font-size: 1.8rem;
+  }
+
+  .ResumeTip_upgraderesumehighlight-upgrade {
+    font-size: 1.4rem;
+    /* padding: 5px 15px; */
+  }
+
+  .resumetip-grid-box-left {
+    width: 100%;
+    /* height: 50vh; */
+  }
+  .resumetip-grid-box-right {
+    visibility: none;
+    display: none;
+  }
+
+  .resumetip-card-left,
+  .resumetip-card-right {
+    width: 100%;
+    padding: 15px;
+    /* height: 40vh; */
+  }
+
+  .resumetip-card-left-inner-title {
+    font-size: 1.2rem;
+  }
+
+  .resumetip-card-left-inner-content p {
+    font-size: 0.9rem;
+  }
+}
+
+/* Small Mobile (max-width: 480px) */
+@media screen and (max-width: 480px) {
+  .resumetips-container {
+    padding: 40px 0px;
+  }
+  .ResumeTip_upgraderesumegcc-text{
+height: 15%;
+    width: 100%;
+    /* background: #000; */
+  }
+  .ResumeTip_upgraderesumegcc-text h2 {
+    font-size: 1.2rem;
+  }
+
+  .ResumeTip_upgraderesumegcc-text p {
+    font-size: 1.2rem;
+  }
+
+  .ResumeTip_upgraderesumegcc-text .ResumeTip_upgraderesumehighlight-upgrade {
+    padding: 0px 20x;
+    gap: 5px; /* Spacing between the icon and text */
+    font-size: 1.5rem; /* Match the font size */
+  }
+  
+  .ResumeTip_upgraderesumehighlight-upgrade img {
+    height: 20px;
+    width: 20px;
+  }
+
+  .resumetip-grid-container {
+    gap: 10px;
+   
+  }
+  .resumetip-gridboxes {
+    width: 100%;
+   height: fit-content;
+    display: flex;
+    gap: 20px;
+   
+  }
+  .resumetip-card-left,
+  .resumetip-card-right {
+    padding: 0px;
+   height:auto ;
+  }
+
+  .resumetip-card-left-inner-title {
+    font-size: 0.8rem;
+/* background: #000; */
+  }
+
+  .resumetip-card-left-inner-content p {
+    font-size: 0.7rem;
+    /* line-height: 10px; */
+  }
+}

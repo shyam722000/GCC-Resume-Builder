@@ -1,0 +1,33 @@
+.languages-section {
+    margin-top: 30px;
+  }
+  
+  .languages-title {
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 12px;
+    color: #0a623e;
+  }
+  
+  .languages-list {
+    list-style-type: none;
+    padding: 0;
+  }
+  
+  .language-item {
+    display: flex;
+    justify-content: space-between;
+    padding: 8px 0;
+    border-bottom: 1px solid #e0e0e0;
+  }
+  
+  .language-name {
+    font-weight: 600;
+    color: #333;
+  }
+  
+  .language-level {
+    font-style: italic;
+    color: #555;
+  }
+  

@@ -1,0 +1,50 @@
+
+  
+
+
+  .resume-section{
+    width: 100%;
+  }
+  @media print {
+    .resume-container {
+      page-break-after: always;
+    }
+  }
+  
+  .capitalize h1,
+  .capitalize h2,
+  .capitalize h3 {
+    text-transform: capitalize;
+  }
+  
+  .uppercase h1,
+  .uppercase h2,
+  .uppercase h3 {
+    text-transform: uppercase;
+  }
+  
+  .janedorris-template {
+    font-family: var(--font-family, Arial);
+  }
+  
+  
+  @media print {
+    /* Ensures each section breaks properly */
+    .resume-section {
+      page-break-inside: avoid; /* Avoid cutting sections in half */
+    }
+  
+    /* Forces a new page before this element */
+    .page-break {
+      page-break-before: always;
+    }
+  
+    /* Ensure full-page breaks */
+    .kerala-template {
+      page-break-after: always;
+    }
+    #janedorrisContainer {
+      page-break-after: always;
+    }
+  }
+  

@@ -1,0 +1,460 @@
+/* Main container */
+.gccready {
+  max-width: 1100px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  text-align: center;
+  padding-top: 60px;
+  padding-bottom: 60px;
+  border-radius: 24px;
+  height: auto;
+}
+
+.GCCresumegcc-text {
+  height: 20%;
+  /* border: 2px solid black; */
+}
+
+.GCCresumegcc-text h2 {
+  font-size: 2.5rem;
+  font-weight: bold;
+  color: #202124;
+  font-family: Arial, Helvetica, sans-serif;
+}
+.GCCresumegcc-text p {
+  font-size: 2.5rem;
+  font-weight: bold;
+  color: #202124;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.GCCresumegcc-text .GCCresumehighlight-upgrade {
+  background: #eccdff; /* Light purple background */
+  padding: 0px 25px;
+  border-radius: 35px;
+  font-family: Arial, Helvetica, sans-serif;
+  font-weight: 400;
+  color: #8000ff; /* Adjusted purple text */
+  display: inline-flex; /* Ensures proper alignment */
+  align-items: center;
+  gap: 5px; /* Spacing between the icon and text */
+  font-size: 2rem; /* Match the font size */
+}
+
+.GCCresumehighlight-upgrade img {
+  height: 30px;
+  width: 30px;
+}
+
+.gcc-grid-container{
+  display: flex;
+  justify-content: center;
+}
+
+/* Grid Layout */
+.gccready-grid {
+  display: grid;
+  width: 90%;
+  grid-template-columns: 1fr;
+  gap: 20px;
+}
+
+/* Two-column layout for larger screens */
+@media (min-width: 768px) {
+  .gccready-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+/* Card Styling */
+.gccready-card {
+  display: flex;
+  align-items: start;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 25px;
+  background: rgba(240, 247, 254, 1);
+
+  padding: 45px;
+  border-radius: 12px;
+  text-align: left;
+}
+
+/* Check Icon (Placed Inside the Description) */
+.check-icon {
+  width: 20px;
+  height: 20px;
+  display: block;
+  margin-top: 10px;
+}
+
+/* Card Text */
+.gccready-card-title {
+  font-size: 1.2rem;
+  font-weight: 600;
+  margin-bottom: 5px;
+}
+
+.gccready-card-description {
+  font-family: Arial;
+  font-weight: 400;
+  font-size: 1rem;
+  line-height: 26px;
+  letter-spacing: -0.75px;
+  vertical-align: middle;
+}
+
+.gccready-card-description-main {
+  width: 100%;
+  height: auto;
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+.highlight-upgrade img {
+  height: 30px;
+  width: 30px;
+}
+
+.gccready-card-title p {
+  font-family: Arial;
+  font-weight: 700;
+  font-size: 1.8rem;
+  color: #202124;
+  line-height: 36px;
+  letter-spacing: -1px;
+  vertical-align: middle;
+}
+
+/* Footer */
+.gccready-footer {
+  width: 100%;
+  /* height: 400px; */
+  display: flex;
+  gap: 20px;
+  /* border: 2px solid black; */
+}
+.gccready-left {
+  width: 50%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+.gccready-right {
+  width: 50%;
+  /* height: 100%; */
+  background: rgba(251, 188, 4, 1);
+  border-radius: 24px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.gccready-left-top {
+  width: 100%;
+  /* height: 40%; */
+  border-radius: 24px;
+  background: rgba(25, 103, 210, 1);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  justify-content: space-between;
+}
+.gccready-left-bottom {
+  width: 100%;
+  height: 70%;
+  border-radius: 24px;
+  background: rgba(129, 26, 232, 1);
+}
+.gccready-left-bottom img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 24px;
+}
+
+.gccready-left-top-content {
+  width: auto;
+  height: auto;
+  text-align: left;
+  padding: 10px;
+}
+.gccready-left-top-image {
+  width: 100px;
+  height: 90%;
+  background: rgba(208, 231, 253, 1);
+  border-radius: 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.gccready-left-top-image img {
+  width: 60%;
+  height: 60%;
+}
+
+.gccready-left-top-content p {
+  font-family: Arial;
+  font-weight: 700;
+  font-size: 30px;
+  line-height: 32px;
+  letter-spacing: -1.25px;
+  vertical-align: middle;
+  color: white;
+}
+.gccready-right-inner {
+  width: 80%;
+  height: 90%;
+  text-align: left;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding-right: 30px;
+}
+.gccready-right-title {
+  font-family: Arial;
+  font-weight: 400;
+  font-size: 13.78px;
+  line-height: 24px;
+  letter-spacing: 0.5px;
+  vertical-align: middle;
+  text-transform: uppercase;
+}
+.gccready-right-content {
+  font-family: Arial;
+  font-weight: 700;
+  font-size: 2.8rem;
+  color: #202124;
+  line-height: 48px;
+  letter-spacing: -1.25px;
+  vertical-align: middle;
+}
+.create-resume-btn {
+  width: 50%;
+  height: 48px;
+cursor: pointer;
+  border-radius: 24px;
+  background: rgba(129, 26, 232, 1);
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  padding-left: 10px;
+  padding-right: 10px;
+}
+.create-resume-btn img {
+  width: 20px;
+  height: 20px;
+}
+
+
+/* Responsive */
+
+
+
+@media (min-width: 768px) {
+    .gccready-grid {
+      grid-template-columns: 1fr 1fr;
+      
+    }
+  }
+  
+  /* Card Styling */
+  .gccready-card {
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    justify-content: space-between;
+    gap: 20px;
+    background: rgba(240, 247, 254, 1);
+    padding: 30px;
+    border-radius: 12px;
+    text-align: left;
+  }
+  
+  /* Card Title & Description */
+  .gccready-card-title {
+    font-size: 1.2rem;
+    font-weight: 600;
+  }
+  
+  .gccready-card-description {
+    font-family: Arial;
+    font-weight: 400;
+    font-size: 1rem;
+    line-height: 26px;
+    letter-spacing: -0.75px;
+  }
+  
+  .gccready-card-description-main {
+    width: 100%;
+    display: flex;
+    gap: 10px;
+    align-items: flex-start;
+  }
+  
+  /* Responsive Footer */
+  .gccready-footer {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+  }
+  
+  .gccready-left,
+  .gccready-right {
+    width: 100%;
+  }
+  
+  /* Adjust for larger screens */
+  @media (min-width: 768px) {
+    .gccready-footer {
+      flex-direction: row;
+    }
+  
+    .gccready-left,
+    .gccready-right {
+      width: 50%;
+    }
+  }
+  
+  .gccready-left-top {
+    width: 100%;
+    border-radius: 24px;
+    background: rgba(25, 103, 210, 1);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px;
+  }
+  
+  .gccready-left-bottom {
+    width: 100%;
+    border-radius: 24px;
+    background: rgba(129, 26, 232, 1);
+  }
+  
+  .gccready-left-bottom img {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+    border-radius: 24px;
+  }
+  
+  .gccready-left-top-content {
+    padding: 10px;
+  }
+  
+  .gccready-left-top-image {
+    width: 80px;
+    height: 80px;
+    background: rgba(208, 231, 253, 1);
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  
+  .gccready-left-top-image img {
+    width: 50%;
+    height: 50%;
+  }
+  
+  .gccready-left-top-content p {
+    font-family: Arial;
+    font-weight: 700;
+    font-size: 24px;
+    line-height: 30px;
+    color: white;
+  }
+  
+  /* Right Section */
+  .gccready-right {
+    background: rgba(251, 188, 4, 1);
+    border-radius: 24px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+  }
+  
+  .gccready-right-inner {
+    width: 90%;
+    text-align: left;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding-right: 10px;
+  }
+  
+  .gccready-right-title {
+    font-family: Arial;
+    font-weight: 400;
+    font-size: 12px;
+    text-transform: uppercase;
+  }
+  
+
+  /* Mobile Adjustments */
+  @media (max-width: 480px) {
+    .GCCresumegcc-text h2 {
+      font-size: 1.8rem;
+    }
+  
+    .GCCresumegcc-text p {
+      font-size: 1.5rem;
+    }
+  
+    .GCCresumegcc-text .GCCresumehighlight-upgrade {
+      background: #eccdff; /* Light purple background */
+      padding: 0px 20px;
+      border-radius: 35px;
+      font-family: Arial, Helvetica, sans-serif;
+      font-weight: 400;
+      color: #8000ff; /* Adjusted purple text */
+      display: inline-flex; /* Ensures proper alignment */
+      align-items: center;
+      gap: 5px; /* Spacing between the icon and text */
+      font-size: 1.5rem; /* Match the font size */
+    }
+  
+    
+.GCCresumehighlight-upgrade img {
+  height: 15px;
+  width: 15px;
+}
+    .gccready-card {
+      padding: 20px;
+    }
+  
+    .gccready-card-title p {
+      font-size: 1.5rem;
+      line-height: 28px;
+    }
+  
+    .gccready-right-content {
+      font-size: 24px;
+      line-height: 36px;
+    }
+  
+    .create-resume-btn {
+      width: 100%;
+    }
+    .gccready-footer {
+      width: 100%;
+      justify-content: center;
+      /* background: #000; */
+      align-items: center;
+      display: flex;
+   
+    }
+    .gccready-left,
+    .gccready-right {
+      width: 90%;
+    }
+    
+  }

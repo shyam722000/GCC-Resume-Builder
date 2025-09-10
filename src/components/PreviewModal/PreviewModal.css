@@ -1,0 +1,111 @@
+
+@keyframes fadeScaleIn {
+  from {
+    opacity: 0;
+    transform: scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.previewModal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(47, 41, 41, 0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+  animation: fadeInOverlay 0.2s ease-in;
+}
+
+@keyframes fadeInOverlay {
+  from {
+    background: rgba(47, 41, 41, 0);
+  }
+  to {
+    background: rgba(47, 41, 41, 0.5);
+  }
+}
+
+.previewModal-content {
+  background: #282828;
+  padding: 10px;
+  width: 72%;
+  border: 1px solid rgb(144, 140, 140);
+  height: 90%;
+  top: 25px;
+  overflow-y: scroll;
+  border-radius: 15px;
+  position: relative;
+  box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+  /* Hide scrollbar */
+  scrollbar-width: none; /* Firefox */
+  -ms-overflow-style: none; /* IE and Edge */
+  
+}
+
+.previewModal-content::-webkit-scrollbar {
+  display: none; /* Chrome, Safari, Opera */
+}
+/* ✨ Animation class */
+.previewModal-content.animate-in {
+  animation: fadeScaleIn 0.3s ease-out;
+}
+
+.previewModal-header {
+  padding: 10px;
+  display: flex;
+  justify-content: space-between;
+  border-bottom: 1px solid white;
+  margin-bottom: 5px;
+}
+.previewModal-header p {
+  color: white;
+  font-size: 1.5rem;
+  font-weight: 500;
+  font-family: "DM Serif Display", serif;
+}
+.previewModal-close {
+  position: sticky;
+  top: 10px;
+  right: 15px;
+  left: 10px;
+  font-weight: 600;
+  background: #fbfbfb;
+  color: rgb(2, 2, 2);
+  padding: 5px 10px;
+  border-radius: 50%;
+  cursor: pointer;
+}
+.previewModal-close:hover {
+  background: #ac0945;
+  box-shadow: rgba(50, 50, 93, 0.25) 0px 50px 100px -20px,
+    rgba(0, 0, 0, 0.3) 0px 30px 60px -30px,
+    rgba(10, 37, 64, 0.35) 0px -2px 6px 0px inset;
+}
+
+.previewModal-resumePreview {
+  width: 100%;
+  padding: 0 20px;
+}
+
+.previewModal-download {
+  position: absolute;
+  top: 10px;
+  right: 50px;
+  background: #6d0eb2;
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background 0.3s ease;
+}
+
+.previewModal-download:hover {
+  background: #6d0eb2;
+}

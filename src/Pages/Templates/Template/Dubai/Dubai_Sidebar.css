@@ -1,0 +1,32 @@
+.Dubai_sidebar-template {
+
+    width: 100%;
+/* height: fit-content; */
+    transition: background-color 0.3s ease-in-out;
+    /* border: 1px solid #182d40; */
+    min-height: 100%;
+}
+
+
+
+  .Dubai_profile-section {
+    display: flex;
+    justify-content: flex-end;
+    
+    align-items: center;
+    /* height: 100%; */
+    /* width: fit-content;  */
+    /* margin-bottom: 30px; */
+    /* border: 2px solid black; */
+}
+
+  
+.Dubai_profile-img {
+    width: 110px !important;
+    height: 110px !important;
+    border-radius: 50%;
+    object-fit: cover;
+    max-width: 110px;
+    clip-path: circle(50%);
+    max-height: 110px;
+}

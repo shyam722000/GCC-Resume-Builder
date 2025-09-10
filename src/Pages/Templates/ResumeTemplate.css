@@ -1,0 +1,16 @@
+  
+  .resume-content {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  
+  .resume-page {
+    width: 794px; /* A4 width */
+    height: 1122px; /* A4 height */
+    /* background: white; */
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+    padding: 20px;
+  }
+  

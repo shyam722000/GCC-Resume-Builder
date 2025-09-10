@@ -1,0 +1,81 @@
+.experience-description p {
+  line-height: var(--description-line-height, 1.5);
+}
+.experience-description ul {
+  line-height: var(--description-line-height, 1.5);
+}
+
+.experience-description li {
+  line-height: var(--description-line-height, 1.5);
+}
+.experience-description {
+  line-height: var(--lineHeight, 1.2) !important;
+}
+
+/* 3 colums awards */
+
+.awards-container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem;
+}
+
+.awards-container ol {
+  margin: 0;
+  padding: 0;
+  list-style-position: inside;
+  display: contents;
+}
+
+.awards-container ul {
+  margin: 0;
+  padding: 0;
+  list-style-position: inside;
+  display: contents;
+}
+
+.awards-container li {
+  line-height: var(--description-line-height);
+  break-inside: avoid;
+  /* border: 1px solid black; */
+}
+
+/* =====Goa Resume Awards 2 columsn */
+
+.Goaawards-container {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.5rem;
+}
+
+.Goaawards-container ol {
+  margin: 0;
+  padding: 0;
+  list-style-position: inside;
+  display: contents;
+}
+
+.Goaawards-container ul {
+  margin: 0;
+  padding: 0;
+  list-style-position: inside;
+  display: contents;
+}
+
+.Goaawards-container li {
+  line-height: var(--description-line-height);
+  break-inside: avoid;
+  /* border: 1px solid black; */
+}
+
+
+.skill-block {
+  display: block; 
+  /* margin-bottom: 8px; */
+  border-bottom: 1px solid #808b8c; 
+  /* padding-bottom: 4px */
+}
+
+.skill-block:last-child {
+  margin-bottom: 0;
+}

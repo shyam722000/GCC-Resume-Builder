@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_1" data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 108.17 113.24">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #ede5f1;
+      }
+
+      .cls-2 {
+        fill: #cdc5db;
+      }
+
+      .cls-3 {
+        fill: #cdc2e0;
+      }
+    </style>
+  </defs>
+  <circle class="cls-2" cx="96.64" cy="26.75" r="10.31"/>
+  <rect class="cls-1" x="9.14" y="9.63" width="82.74" height="92.94" rx="12" ry="12" transform="translate(16.81 -11.45) rotate(15.49)"/>
+  <circle class="cls-3" cx="54.4" cy="59.59" r="43.15"/>
+  <circle class="cls-2" cx="18.73" cy="88.07" r="8.48"/>
+</svg>

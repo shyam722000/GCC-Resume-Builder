@@ -1,0 +1,246 @@
+/* Layout */
+.Choose-plan_pricing-plans {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 20px;
+    /* margin-top: 20px; */
+  }
+  
+  /* Plan Card */
+  .Choose-plan_plan {
+    width: 400px;
+    /* border: 1px solid #000; */
+    border-radius: 15px;
+    padding: 20px;
+    height: auto;
+    text-align: center;
+    background: white;
+box-shadow: rgba(50, 50, 93, 0.25) 0px 30px 60px -12px, rgba(0, 0, 0, 0.3) 0px 18px 36px -18px;    padding-bottom: 50px;
+  }
+  
+  /* Header Section */
+  .Choose-plan_header {
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    height: auto;
+    justify-content: space-between;
+    border-radius: 12px;
+    margin-bottom: 25px;
+  }
+  
+  .Choose-plan_pro {
+    background: #ddeeff;
+    /* color: #6b47dc; */
+    padding: 20px;
+    height: 45%;  
+    /* margin-bottom: 25px; */
+   
+  }
+  
+  .Choose-plan_offer {
+    background: #6b47dc;
+    color: white;
+    padding: 20px;
+    height: 45%;  
+  }
+  
+  /* Title & Subtitle */
+  .Choose-plan_plan-title {
+    font-size: 1.2rem;
+    font-weight: 400;
+    margin-bottom: 5px;
+    color: #6b47dc;
+  }
+  .Choose-plan_plan-title-right {
+    font-size: 1.2rem;
+    font-weight: 400;
+    margin-bottom: 5px;
+    color: #FED507;
+  }
+  
+  .Choose-plan_plan-subtitle {
+    display: inline-block;
+    font-size: 0.8rem;
+    font-weight: 700;
+    padding: 4px 12px;
+    background:white;
+    border-radius: 10px;
+    color: #6b47dc;
+  }
+    
+  .Choose-plan_plan-subtitle-right {
+    display: inline-block;
+    font-size: 0.8rem;
+    font-weight: 700;
+    padding: 4px 12px;
+    background:white;
+    border-radius: 10px;
+    color: #6b47dc;
+  }
+  .Choose-plan_description{
+    font-size: 14px;
+    color: rgb(27, 26, 26);
+  }
+  
+  /* Pricing */
+  .Choose-plan_price {
+    font-size: 3.5rem;
+    font-weight: bold;
+    margin: 10px 0;
+    color: #292828;
+  }
+  
+  .Choose-plan_price-subtext {
+    font-size: 1rem;
+    color: rgb(72, 71, 71);
+    font-weight: 600;
+  }
+  .Choose-plan_price-subtext-right {
+    font-size: 0.8rem;
+    color: rgb(255, 255, 255);
+    font-weight: 400;
+  }
+  
+  /* Features List */
+  .Choose-plan_features {
+    text-align: center;
+    padding: 20px;
+    margin-top: 15px;
+    list-style: none;
+    /* background: #000; */
+  }
+  
+  .Choose-plan_features li {
+    font-size: 0.8rem;
+ color: #202124;
+ font-family: "inter", sans-serif;
+    margin-bottom: 8px;
+  }
+  
+  /* Buttons */
+  .Choose-plan_plan-button {
+    width: 50%;
+    padding: 15px;
+    border: 1px solid #292828;
+    color:#6b47dc;
+    border-radius: 25px;
+    font-size: 0.8rem;
+    font-weight: 400;
+  
+    cursor: pointer;
+    margin-top: 15px;
+  }
+  
+  /* Highlighted Offer Plan */
+  .Choose-plan_highlight {
+    /* background: #6b47dc; */
+    color: white;
+  }
+  
+  .Choose-plan_highlight .Choose-plan_plan-title,
+  .Choose-plan_highlight .Choose-plan_plan-subtitle {
+    color: white;
+  }
+  
+  .Choose-plan_highlight .Choose-plan_plan-subtitle {
+    background: #8b5cf6;
+  }
+  
+  .Choose-plan_highlight .Choose-plan_price {
+    color: white;
+  }
+  
+  .Choose-plan_highlight .Choose-plan_price-subtext {
+    color: #e0d8ff;
+  }
+  
+  .Choose-plan_discount {
+    background: #ff4081;
+    color:#FED507;
+    font-weight: 400;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size:0.85rem;
+    padding: 10px 10px;
+    border-radius: 6px;
+    margin: 10px 0;
+    display: inline-block;
+  }
+  
+  .Choose-plan_highlight-btn {
+    background: #6b47dc;
+    color: #ffffff;
+  }
+  
+  /* Responsive Design */
+
+/* For tablets and small screens */
+@media screen and (max-width: 1024px) {
+  .Choose-plan_pricing-plans {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .Choose-plan_plan {
+    width: 80%;
+  }
+}
+
+/* For mobile devices */
+@media screen and (max-width: 768px) {
+  .Choose-plan_pricing-plans {
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+  }
+
+  .Choose-plan_plan {
+    width: 90%;
+    padding: 15px;
+  }
+
+  .Choose-plan_price {
+    font-size: 2.5rem;
+  }
+
+  .Choose-plan_features li {
+    font-size: 0.9rem;
+  }
+
+  .Choose-plan_plan-button {
+    width: 100%;
+    padding: 12px;
+    font-size: 1rem;
+  }
+}
+
+/* For very small screens */
+@media screen and (max-width: 480px) {
+  .Choose-plan_pricing-plans {
+    padding: 10px;
+    flex-direction: column-reverse;
+  }
+
+  .Choose-plan_plan {
+    width: 95%;
+  }
+
+  .Choose-plan_price {
+    font-size: 2rem;
+  }
+
+  .Choose-plan_features {
+    padding: 10px;
+  }
+
+  .Choose-plan_features li {
+    font-size: 0.8rem;
+  }
+
+  .Choose-plan_plan-button {
+    font-size: 0.9rem;
+    padding: 10px;
+  }
+}

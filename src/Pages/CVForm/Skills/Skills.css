@@ -1,0 +1,564 @@
+.skills-toolbar button.active {
+  background-color: #e0e0e0; /* Light gray background to indicate active */
+  color: #000; /* Ensure icon is visible */
+  border-radius: 4px; /* Optional: Rounded corners */
+}
+
+.skills-toolbar button {
+  background: none;
+  border: none;
+  padding: 2px;
+  color: #6d0eb2;
+  cursor: pointer;
+  /* margin-right: 5px; */
+}
+
+.skills-toolbar button:hover {
+  background-color: #f0f0f0; /* Optional: Hover effect */
+}
+
+.skills-editorContent {
+  height: 180px;
+  max-height: 180px;
+  font-size: 0.75rem;
+  padding: 10px;
+  overflow-y: auto;
+  border-radius: 5px;
+  width: 100%;
+  position: relative;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  font-family: "Poppins", sans-serif;
+  color: #202020;
+  margin-bottom: 40px;
+  /* background: #000; */
+}
+
+.skills-editorContent ul,
+.skills-editorContent ol {
+  margin: 0;
+  padding-left: 20px;
+}
+
+.skills-editorContent li {
+  margin: 0;
+  padding: 0;
+}
+
+/* ================================== */
+
+.skills-container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: #ffffff;
+  /* padding: 20px 0px; */
+}
+
+/* ========== STEP 1: Skills Introduction ========== */
+
+.skills-introContainer {
+  width: 100%;
+  padding: 40px 30px;
+}
+
+.skills-intro {
+  display: flex;
+  justify-content: space-between;
+  flex-direction: row;
+  width: 100%;
+  height: 70vh;
+  gap: 20px;
+  /* padding: 20px; */
+  /* border: 2px solid black; */
+}
+
+.skills-introLeft {
+  width: 75%;
+  /* border: 2px solid black; */
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+}
+
+.skills-goBack {
+  font-size: 0.8rem;
+  color: blue;
+  font-family: "Poppins", sans-serif;
+  cursor: pointer;
+  text-decoration: underline;
+  margin-bottom: 10px;
+}
+
+.skills-heading {
+  font-family: "DM Serif Display", serif;
+  font-size: 1.8rem;
+  color: #6d0eb2;
+  margin-bottom: 10px;
+  font-weight: 400;
+}
+
+.skills-heading span {
+  font-size: 2.5rem;
+  text-align: left;
+  display: block;
+}
+
+.skills-description {
+  font-family: "Poppins", sans-serif;
+  color: #0f0f0f;
+  text-align: left;
+  font-size: 0.8rem;
+  margin-bottom: 20px;
+}
+
+.skills-noTips {
+  color: #6a0dad;
+  font-weight: bold;
+  font-size: 0.8rem;
+  cursor: pointer;
+}
+.skills-noTips:hover {
+  text-decoration: underline;
+}
+
+.skills-introRight {
+  width: 25%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  /* border: 2px solid red; */
+}
+
+.skills-preview img {
+  width: 100%;
+  max-width: 250px;
+  border-radius: 10px;
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.5);
+}
+
+.skills-preview p {
+  font-weight: 600;
+  margin-top: 5px;
+  cursor: pointer;
+  text-align: center;
+}
+
+/* ========== STEP 2: Skills Input Section ========== */
+
+.skills-formContainer {
+  width: 100%;
+  padding: 40px 30px;
+  /* background: #f8f8f8; */
+  border-radius: 10px;
+}
+
+.skills-header {
+  text-align: left;
+  margin-bottom: 20px;
+}
+
+.skills-title {
+  font-family: "DM Serif Display", serif;
+  font-size: 1.8rem;
+  color: #6d0eb2;
+  margin-bottom: 10px;
+  font-weight: 400;
+}
+
+.skills-subtitle {
+  font-family: "Poppins", sans-serif;
+  color: #0f0f0f;
+  font-size: 0.8rem;
+  margin-bottom: 20px;
+}
+
+.skills-content {
+  display: flex;
+  gap: 20px;
+  /* border: 1px solid black; */
+  justify-content: space-between;
+}
+
+.skills-leftSection {
+  width: 55%;
+  background: white;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  padding: 15px;
+  position: relative;
+  height: fit-content;
+}
+
+/* Toolbar */
+.skills-toolbar {
+  display: flex;
+  gap: 20px;
+}
+.addSkills {
+  text-align: left;
+  font-family: "Poppins", sans-serif;
+  color: #636060;
+  font-size: 0.7rem;
+  margin-top: 5px;
+}
+.skills-toolbar button {
+  background: none;
+  border: none;
+  font-size: 1rem;
+  cursor: pointer;
+  color: #6d0eb2;
+}
+
+.skills-toolbar button:hover {
+  background-color: #e5e7eb; /* Light gray on hover */
+}
+
+.skills-toolbar button.active {
+  border-color: 1px solid #000000;
+  color: #000000; /* Purple text */
+  /* background-color: #b52424;  */
+  /* padding: 5px; */
+  font-size: 1.1rem;
+}
+
+/* Selected Skills inside Left Section */
+.selected-skill {
+  display: inline-block;
+  background: #6d0eb2;
+  color: white;
+  padding: 5px 80px;
+  margin: 5px;
+  border-radius: 5px;
+  font-size: 0.75rem;
+  cursor: pointer;
+  transition: background 0.2s ease-in-out;
+}
+
+.selected-skill:hover {
+  background: #5a0099;
+}
+
+.skills-enhanceAI {
+  position: absolute;
+  bottom: 10px;
+  right: 10px;
+  font-size: 0.8rem;
+  background: linear-gradient(
+    90deg,
+    rgba(95, 68, 255, 1) 0%,
+    rgba(112, 66, 255, 1) 52%,
+    rgba(145, 63, 255, 1) 100%
+  );
+  color: white;
+  padding: 10px 15px;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+  transition: background 0.6s ease-in-out;
+}
+
+.skills-enhanceAI:hover {
+  background: linear-gradient(
+    270deg,
+    rgba(95, 68, 255, 1) 0%,
+    rgba(112, 66, 255, 1) 52%,
+    rgba(145, 63, 255, 1) 100%
+  );
+}
+
+.skills-rightSection {
+  width: 40%;
+  background: #fafafa;
+  border-radius: 10px;
+  border: 1px solid #b6b5b5;
+  padding: 20px;
+}
+.skills-suggestionsHeading {
+  font-family: "Poppins", sans-serif;
+  color: #0f0f0f;
+  font-size: 0.8rem;
+  font-weight: 400;
+  text-align: left;
+  margin-bottom: 10px;
+}
+.skills-searchInput {
+  width: 100%;
+  border: none;
+  padding: 10px;
+  box-shadow: rgba(0, 0, 0, 0.16) 0px 1px 4px;
+  border-radius: 5px;
+  padding: 10px 40px 10px 10px;
+  font-size: 0.7rem;
+  /* margin-bottom: 10px; */
+}
+
+.search-icon {
+  position: absolute;
+  right: 12px;
+  bottom: 8px;
+  font-size: 18px;
+  color: #777;
+  cursor: pointer;
+}
+
+.skill_searchContainer {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.skills-suggestionList {
+  max-height: 250px;
+  overflow-y: auto;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+.skills-suggestionList::-webkit-scrollbar {
+  display: none;
+}
+
+.skills-suggestionItem {
+  display: flex;
+  color: #0f0f0f;
+  font-size: 0.7rem;
+  gap: 10px;
+  padding: 10px;
+  text-align: left;
+  align-items: center;
+}
+
+.skills-addButton {
+  background: none;
+  border: 1px solid #6d0eb2;
+  color: #6d0eb2;
+  padding: 4px 10px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 0.7rem;
+}
+
+.skills-buttons {
+  display: flex;
+  justify-content: flex-end;
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.skills-previewBtn {
+  border: 1px solid #6d0eb2;
+  color: #6d0eb2;
+  padding: 10px 25px;
+  font-family: "Poppins", sans-serif;
+  font-weight: 600;
+  border-radius: 25px;
+  font-size: 0.9rem;
+  cursor: pointer;
+  background: none;
+}
+
+.skills-nextBtn {
+  background: #6d0eb2;
+  color: white;
+  padding: 10px 25px;
+  font-family: "Poppins", sans-serif;
+  font-weight: 600;
+  font-size: 0.9rem;
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+}
+
+/* Bottom Bar for Mobile */
+.skills-bottomBar {
+  display: none; /* Hidden by default, shown on mobile */
+}
+
+.skills-bottomBarBtn {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  font-weight: 500;
+  cursor: pointer;
+  font-family: "Poppins", sans-serif;
+}
+
+.skills-nextBtnMobile {
+  background: #6d0eb2;
+  color: #ffffff;
+}
+
+.loading-indicator {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 10px;
+  /* background: #000; */
+  /* height:20%; */
+}
+
+.spinner {
+  animation: spin 1s linear infinite;
+  font-size: 24px;
+  color: #6a0dad;
+}
+.skills-addButton:disabled {
+  background-color: #cccccc;
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+@keyframes spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* ========== Responsive Styling ========== */
+
+@media (max-width: 1024px) {
+  .skills-intro {
+    flex-direction: column;
+    height: auto;
+    align-items: center;
+    /* padding: 20px; */
+  }
+
+  .skills-introLeft,
+  .skills-introRight {
+    width: 100%;
+  }
+
+  .skills-content {
+    flex-direction: column;
+    gap: 30px;
+  }
+
+  .skills-leftSection,
+  .skills-rightSection {
+    width: 100%;
+  }
+
+  .skills-buttons {
+    justify-content: flex-end;
+    margin-bottom: 50px;
+  }
+
+  /* Hide bottom bar on larger screens */
+  .skills-bottomBar {
+    display: none;
+  }
+}
+
+@media (max-width: 768px) {
+  .skills-container {
+    padding: 0px 0px;
+  }
+  .skills-introContainer {
+    width: 100%;
+    padding: 10px 10px;
+    margin-bottom: 50px;
+  }
+  .skills-heading {
+    font-size: 1.3rem;
+  }
+  .skills-formContainer {
+    padding: 10px 10px;
+    margin-bottom: 50px; /* Add margin to prevent overlap with bottom bar */
+  }
+
+  .skills-heading span {
+    font-size: 2rem;
+  }
+
+  .skills-description {
+    font-size: 0.75rem;
+  }
+
+  .skills-noTips {
+    font-size: 0.75rem;
+  }
+
+  .skills-title {
+    font-size: 1.5rem;
+  }
+
+  .skills-subtitle {
+    font-size: 0.75rem;
+  }
+
+  .skills-editorContent {
+    padding: 10px 20px;
+    height: 150px;
+    font-size: 0.75rem;
+  }
+
+  .selected-skill {
+    padding: 5px 20px;
+    font-size: 0.7rem;
+  }
+
+  .skills-enhanceAI {
+    font-size: 0.7rem;
+    padding: 8px 12px;
+  }
+
+  .skills-suggestionsHeading {
+    font-size: 0.75rem;
+  }
+
+  .skills-searchInput {
+    font-size: 0.7rem;
+  }
+
+  .skills-suggestionItem {
+    font-size: 0.65rem;
+  }
+
+  .skills-addButton {
+    font-size: 0.65rem;
+  }
+
+  .skills-previewBtn,
+  .skills-nextBtn {
+    font-size: 0.8rem;
+    padding: 8px 20px;
+  }
+  .skills-introRight {
+    display: none;
+  }
+  .skills-previewBtn {
+    display: none;
+  }
+
+  /* Hide Original Buttons on Mobile */
+  .skills-buttons {
+    display: none;
+  }
+
+  /* Show and Style Bottom Bar on Mobile */
+  .skills-bottomBar {
+    display: flex;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background: #ffffff;
+    border-top: 1px solid #e0e0e0;
+    padding: 10px;
+    box-shadow: 0px -2px 5px rgba(0, 0, 0, 0.1);
+    z-index: 1000;
+    justify-content: center;
+    align-items: center;
+  }
+}

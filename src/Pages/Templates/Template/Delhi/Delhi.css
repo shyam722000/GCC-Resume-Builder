@@ -1,0 +1,59 @@
+.resume-resumeContainerone {
+  width: 210mm;
+  height: 297mm;
+  overflow: hidden;
+  background-color: white;
+  margin: auto;
+}
+
+@media print {
+  .resume-container {
+    display: flex;
+    align-items: stretch;
+    width: 100vw;
+    height: 100vh;
+  }
+}
+
+.capitalize h1,
+.capitalize h2,
+.capitalize h3 {
+  text-transform: capitalize;
+}
+
+.uppercase h1,
+.uppercase h2,
+.uppercase h3 {
+  text-transform: uppercase;
+}
+
+.delhi-template {
+  font-family: var(--font-family, Arial);
+}
+
+@media print {
+  .resume-section {
+    page-break-inside: avoid;
+    text-align: left !important;
+    display: flex;
+    text-align: left;
+    align-items: flex-start;
+    justify-content: flex-start;
+  }
+
+  .page-break {
+    page-break-before: always;
+    display: block;
+    height: 20px;
+  }
+
+  .delhi-template {
+    page-break-after: always;
+  }
+  #resumeContainer {
+    width: 100%;
+    min-height: 100vh;
+    margin: 0;
+    padding: 0;
+  }
+}

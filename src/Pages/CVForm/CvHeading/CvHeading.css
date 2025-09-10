@@ -1,0 +1,738 @@
+@import url("https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900&display=swap");
+
+.CvHead_container {
+  display: flex;
+  justify-content: space-between;
+  padding: 40px 20px;
+  flex-wrap: wrap;
+  flex-direction: row;
+  width: 100%;
+  background-color: #ffffff;
+}
+
+.CvHead_left {
+  width: 100%;
+  padding: 0 10px;
+}
+
+.CvHead_headingContainer {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.CvHead_headingsection {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  /* margin-bottom: 20px; */
+}
+
+/* Back Link */
+.CvHeadgoback {
+  font-size: 0.8rem;
+  color: blue;
+  font-family: "Poppins", sans-serif;
+  cursor: pointer;
+  font-weight: 500;
+  text-decoration: underline;
+}
+
+.cvsectiontitle {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+@media (min-width: 768px) {
+  .cvsectiontitle {
+    display: none;
+  }
+}
+
+
+.sectionnumber {
+  background-color: purple;
+  color: white;
+  padding: 4px 8px;
+  border-radius: 50%;
+  font-size: 13px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 20px;
+  width: 20px;
+}
+
+.cvsectionname {
+  font-size: 0.9rem;
+  font-family: "Poppins", sans-serif;
+  color: #202124;
+  font-weight: 500;
+}
+
+
+/* Heading */
+.CvHead_heading {
+  font-family: "DM Serif Display", serif;
+  font-size: 1.8rem;
+  color: #6d0eb2;
+  font-weight: 400;
+}
+
+/* Subtext */
+.CvHead_subtext {
+  font-family: "Poppins", sans-serif;
+  color: #202124;
+  font-size: 0.9rem;
+  margin-bottom: 20px;
+}
+
+.CvHead_profileAndForm {
+  display: flex;
+  gap: 10px;
+  padding: 5px;
+  width: 100%;
+  padding-bottom: 30px;
+  flex-direction: row;
+}
+
+/* Profile Upload */
+.CvHead_profileUpload {
+  text-align: center;
+  width: fit-content;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  gap: 20px;
+  padding: 10px;
+}
+
+.CvHead_uploadPlaceholder {
+  width: 110px;
+  height: 100px;
+  border-radius: 50%;
+  border: 2px dashed #ccc;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #777;
+  cursor: pointer;
+}
+
+.CvHead_formand_preview {
+  display: flex;
+  flex-direction: row;
+  gap: 20px;
+  width: 100%;
+}
+
+/* Form */
+.CvHead_form {
+  display: flex;
+  flex-direction: column;
+  width: 75%;
+  padding: 5px;
+}
+
+/* Input Group: Aligns inputs horizontally */
+.CvHead_inputGroup {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.CvHead_inputField {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+/* Labels */
+.CvHead_inputField label {
+  font-family: "Poppins", sans-serif;
+  font-size: 0.75rem;
+  font-weight: 500;
+  text-align: left;
+  color: #202020;
+  margin-bottom: 5px;
+}
+
+/* Input Styling */
+.CvHead_inputField input {
+  padding: 10px;
+  border: 1px solid #6d6d6d;
+  border-radius: 8px;
+  color: #202124;
+  font-size: 0.7rem;
+  font-family: "Poppins", sans-serif;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+/* Error Input (for email example) */
+.CvHead_errorInput {
+  border-color: red;
+}
+
+.CvHead_extraInfo {
+  display: flex;
+  align-items: flex-start;
+  flex-direction: column;
+  justify-content: flex-start;
+}
+
+/* Extra Info */
+.CvHead_extraInfo p {
+  font-family: "Poppins", sans-serif;
+  font-size: 0.8rem;
+  font-weight: 500;
+  color: #6d0eb2;
+  margin-bottom: 10px;
+}
+
+.CvHead_infoButton {
+  background: none;
+  border: 2px solid #6d0eb2;
+  color: #6d0eb2;
+  padding: 5px 10px;
+  margin-right: 5px;
+  border-radius: 15px;
+  cursor: pointer;
+  font-size: 0.8rem;
+  font-weight: 500;
+  font-family: "Poppins", sans-serif;
+}
+
+.CvHead_infoButton:hover {
+  background: #5a0ca6;
+  color: white;
+}
+
+/* Buttons for Desktop */
+.CvHead_buttons {
+  margin-top: 30px;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+}
+
+.CvHead_preview-btn {
+  padding: 10px 40px;
+  border: none;
+  border-radius: 25px;
+  font-size: 0.9rem;
+  font-weight: 500;
+  cursor: pointer;
+  background: transparent;
+  border: 1px solid #6d0eb2;
+  color: #6d0eb2;
+}
+
+.CvHead_preview-btn:hover {
+  background: #6d0eb2;
+  color: white;
+}
+
+.CvHead_nextBtnContainer {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 50%;
+  justify-content: flex-end;
+}
+
+.CvHead_nextBtn {
+  padding: 10px 40px;
+  border: none;
+  border-radius: 25px;
+  font-size: 0.9rem;
+  font-weight: 500;
+  cursor: pointer;
+  background: transparent;
+  border: 2px solid #6d0eb2;
+  color: #ffffff;
+  background: #6d0eb2;
+}
+
+/* Bottom Bar for Mobile */
+.CvHead_bottomBar {
+  display: none; /* Hidden by default, shown on mobile */
+}
+
+/* Right Section */
+.CvHead_right {
+  width: 28vw;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.CvHead_preview_template {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.CvHead_preview_template img {
+  width: 100%;
+  max-width: 650px;
+  border-radius: 10px;
+  /* height: 60vh; */
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.5);
+}
+
+.small-preview-container {
+  width: 100vw;
+  height: 100vh;
+  overflow-y: auto;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 10px;
+  background: #000;
+}
+
+.small-preview-container > div {
+  width: 800px;
+  height: auto;
+  transform: scale(0.6);
+  transform-origin: top center;
+}
+
+.CvHead_changeTemplate {
+  color: #6d0eb2;
+  font-size: 0.8rem;
+  font-family: "poppins";
+  font-weight: 500;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+/* Full-screen preview modal */
+.CvHead_previewModal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.8);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+  overflow: auto;
+}
+
+.CvHead_previewContent {
+  position: relative;
+  width: 90vw;
+  height: 95vh;
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.2);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: auto;
+}
+
+/* Close button */
+.CvHead_closeBtn {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background: #ff4d4d;
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  font-size: 16px;
+  cursor: pointer;
+  border-radius: 5px;
+  transition: background 0.3s;
+}
+
+.CvHead_closeBtn:hover {
+  background: #cc0000;
+}
+
+.CvHead_resumePreview {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+}
+
+.CvHead_resumeContent {
+  background: white;
+  width: 800px;
+  height: 1122px;
+  max-height: 100%;
+  padding: 20px;
+  box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1);
+  overflow-y: auto;
+}
+
+.CvHead_resumeContent > * {
+  width: 100%;
+  max-width: 100%;
+}
+
+.CvHead_additional-inputs {
+  display: flex;
+  gap: 15px;
+  margin-top: 15px;
+  width: 100%;
+}
+
+/* Common input field styles */
+.CvHead_additional-input {
+  flex: 1;
+  padding: 10px;
+  font-size: 0.7rem;
+  border: 1px solid #666666;
+  border-radius: 5px;
+  outline: none;
+  color: #777;
+  opacity: 0;
+  transition: opacity 0.5s ease-in-out, transform 0.5s ease-in-out;
+}
+
+/* LinkedIn Input: Slide in from Left */
+.CvHead_additional-input.linkedin {
+  transform: translateX(-50px);
+}
+
+.CvHead_additional-input.linkedin.show {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+/* Website Input: Slide in from Right */
+.CvHead_additional-input.website {
+  transform: translateX(50px);
+}
+
+.CvHead_additional-input.website.show {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+/* Focus effect */
+.CvHead_additional-input:focus {
+  border-color: #6d0eb2;
+  box-shadow: 0px 0px 5px rgba(96, 12, 170, 0.3);
+}
+
+.Profile-images-conatiner {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+  align-items: center;
+  width: 100%;
+}
+
+.Upload-image {
+  color: #6d0eb2;
+  font-size: 0.8rem;
+  font-family: "poppins";
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.Delete-image {
+  color: rgb(190, 18, 18);
+  font-size: 1rem;
+  font-family: "poppins";
+  font-weight: 500;
+  cursor: pointer;
+}
+
+/* Desktop Default (above 480px) */
+.CvHead_nameGroup,
+.CvHead_locationGroup,
+.CvHead_contactGroup,
+.CvHead_additionalGroup {
+  flex-direction: row;
+}
+
+/* Mobile Portrait (max-width: 480px) */
+@media screen and (max-width: 480px) {
+  .CvHead_container {
+    flex-direction: column;
+    padding: 5px 0;
+    /* min-height: 100vh; */
+    overflow: hidden;
+  }
+
+  .CvHead_left {
+    width: 100%;
+ 
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    padding: 5px;
+  }
+
+  .CvHead_profileAndForm {
+    flex-direction: column;
+    align-items: center;
+    flex-grow: 1;
+  }
+
+  .CvHead_formand_preview {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    flex-grow: 1;
+  }
+
+  .CvHead_form {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+    padding: 0;
+  }
+
+  /* Hide labels on mobile */
+  .CvHead_inputField label {
+    display: none;
+  }
+
+  /* Adjust input padding and font size for mobile */
+  .CvHead_inputField input {
+    padding: 8px;
+    font-size: 0.65rem;
+    border-radius: 6px;
+    width: 100%;
+    box-sizing: border-box;
+  }
+
+  /* Ensure side-by-side layout for specific groups on mobile */
+  .CvHead_nameGroup,
+  .CvHead_locationGroup,
+  .CvHead_contactGroup,
+  .CvHead_additionalGroup {
+    flex-direction: row !important;
+    gap: 10px;
+  }
+
+  .CvHead_inputGroup {
+    flex-direction: column;
+    margin-bottom: 8px;
+  }
+
+  .CvHead_inputField {
+    flex: 1;
+  }
+
+  .CvHead_additional-inputs {
+    flex-direction: column;
+    width: 100%;
+  }
+.CvHead_headingsection{
+  margin-bottom: 20px;
+}
+  .CvHead_heading {
+    font-size: 1.4rem;
+  }
+
+  .CvHead_subtext {
+    font-size: 0.8rem;
+  }
+
+  .CvHead_profileImg,
+  .CvHead_uploadPlaceholder {
+    width: 90px !important;
+    height: 90px !important;
+  }
+
+  /* Hide the original buttons on mobile */
+  .CvHead_buttons {
+    display: none;
+  }
+
+  /* Show and style the bottom bar on mobile */
+  .CvHead_bottomBar {
+    display: flex;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background: #ffffff;
+    border-top: 1px solid #e0e0e0;
+    padding: 10px 20px;
+    box-shadow: rgba(0, 0, 0, 0.4) 0px 2px 4px, rgba(0, 0, 0, 0.3) 0px 7px 13px -3px, rgba(0, 0, 0, 0.2) 0px -3px 0px inset;
+    z-index: 1000;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+
+  .CvHead_personalDetailsBtn {
+    background: transparent;
+    /* border: 2px solid #6d0eb2; */
+    color: #6d0eb2;
+    font-weight: 500;
+     font-size: 1rem;
+  }
+
+  .CvHead_nextBtnMobile {
+    /* background: #6d0eb2; */
+   color: #6d0eb2;
+    font-weight: 500;
+     font-size: 1rem;
+  }
+
+  .CvHead_right {
+    width: 100%;
+    margin-top: 20px;
+    display: none;
+  }
+
+  .CvHead_preview_template img {
+    max-width: 100%;
+    box-shadow: none;
+  }
+
+  .Profile-images-conatiner {
+    gap: 10px;
+  }
+
+  .CvHead_extraInfo {
+    margin-top: 10px;
+    margin-bottom: 10px;
+  }
+
+  .CvHead_extraInfo p {
+    font-size: 0.75rem;
+  }
+
+  .CvHead_infoButton {
+    padding: 4px 8px;
+    font-size: 0.7rem;
+    border-radius: 12px;
+  }
+}
+
+/* Mobile Landscape & Small Tablets (481px to 768px) */
+@media screen and (min-width: 481px) and (max-width: 768px) {
+  .CvHead_container {
+    flex-direction: column;
+    padding: 15px;
+  }
+
+  .CvHead_left {
+    width: 100%;
+    margin-left: 0;
+    padding-right: 0;
+  }
+
+  .CvHead_profileAndForm {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .CvHead_form {
+    width: 100%;
+  }
+
+  /* On small tablets, keep fields side by side where grouped */
+  .CvHead_inputGroup {
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+
+  .CvHead_additional-inputs {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .CvHead_buttons {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .CvHead_right {
+    margin-top: 20px;
+  }
+
+  .CvHead_preview_template img {
+    max-width: 100%;
+    box-shadow: none;
+  }
+
+  .Profile-images-conatiner {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  /* Hide bottom bar on larger screens */
+  .CvHead_bottomBar {
+    display: none;
+  }
+}
+
+/* Tablets & Small Laptops (769px to 1024px) */
+@media screen and (min-width: 769px) and (max-width: 1024px) {
+  .CvHead_container {
+    flex-direction: column;
+    padding: 20px;
+  }
+
+  .CvHead_left {
+    width: 100%;
+    margin-left: 0;
+    padding-right: 0;
+  }
+
+  .CvHead_form {
+    width: 100%;
+  }
+
+  .CvHead_profileAndForm {
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .CvHead_inputGroup {
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+
+  .CvHead_additional-inputs {
+    flex-direction: row;
+    gap: 10px;
+  }
+
+  .CvHead_right {
+    width: 100%;
+    margin-top: 30px;
+    display: flex;
+    justify-content: center;
+  }
+
+  .CvHead_preview_template img {
+    max-width: 80%;
+  }
+
+  .Profile-images-conatiner {
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    gap: 10px;
+  }
+
+  /* Hide bottom bar on larger screens */
+  .CvHead_bottomBar {
+    display: none;
+  }
+}

@@ -1,0 +1,902 @@
+/* Popup styles */
+.vaidedu_no-education-popup {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.vaidedu_popup-content {
+  background: white;
+  padding: 40px;
+  border-radius: 8px;
+  width: 450px;
+  text-align: center;
+  position: relative;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.vaidedu_popup-close {
+  position: absolute;
+  top: 10px;
+  right: 15px;
+  background: none;
+  border: none;
+  font-size: 18px;
+  font-weight: 600;
+  cursor: pointer;
+  color: #0e0e0e;
+}
+
+.vaidedu_popup-content h3 {
+  font-size: 1.2rem;
+  margin-bottom: 10px;
+  color: #6d0eb2;
+  font-weight: 500;
+  letter-spacing: 0.51px;
+  font-family: "DM Serif Display", serif;
+}
+
+.vaidedu_popup-content p {
+  font-size: 0.8rem;
+  color: #606163;
+  font-family: "poppins", sans-serif;
+  margin-bottom: 20px;
+}
+
+.vaidedu_popup-add-btn {
+  background-color: #6d0eb2;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+  margin-bottom: 10px;
+  width: 100%;
+}
+
+.vaidedu_no-education-link {
+  color: #007bff;
+  cursor: pointer;
+  font-size: 14px;
+  text-decoration: underline;
+}
+
+.vaidedu_no-education-link:hover {
+  color: #0056b3;
+}
+
+.Education_container {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  flex-direction: row;
+  width: 100%;
+  /* min-height: 100vh; */
+  height: 100%;
+}
+
+/* Main Container */
+.EducationIntroContainer {
+  width: 100%;
+  margin: 0 auto;
+  padding: 40px 30px;
+}
+
+/* Flexbox for Left and Right Sections */
+.EducationIntro {
+  display: flex;
+  justify-content: space-between;
+  text-align: left;
+  align-items: flex-start;
+}
+
+/* Left Side */
+.EducationIntroLeft {
+  width: 70%;
+}
+
+.Education_goBack {
+  font-size: 0.8rem;
+  color: blue;
+  font-family: "Poppins", sans-serif;
+  cursor: pointer;
+  text-decoration: underline;
+  margin-bottom: 10px;
+}
+
+.Education_heading {
+  font-family: "DM Serif Display", serif;
+  font-size: 1.8rem;
+  color: #6d0eb2;
+  margin-bottom: 10px;
+  font-weight: 400;
+}
+
+.Education_subHeading {
+  font-family: "Poppins", sans-serif;
+  color: #6d0eb2;
+  font-size: 1.3rem;
+  margin-bottom: 10px;
+}
+
+.Education_description {
+  font-family: "Poppins", sans-serif;
+  color: #0f0f0f;
+  font-size: 0.8rem;
+  margin-bottom: 20px;
+}
+
+.Education_noTips {
+  color: #6d0eb2;
+  font-family: "Poppins", sans-serif;
+  font-weight: 600;
+  font-size: 0.8rem;
+}
+
+.Education_noTips:hover {
+  text-decoration: underline;
+}
+
+/* Right Side */
+.EducationIntroRight {
+  width: 30%;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+}
+
+.Education_preview img {
+  width: 100%;
+  height: auto;
+  border-radius: 20px;
+  margin-bottom: 10px;
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.5);
+}
+
+.Education_preview p {
+  text-align: center;
+}
+
+.Education_preview a:hover {
+  text-decoration: underline;
+}
+
+/* Buttons */
+.Education_buttons {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin-top: 30px;
+}
+
+.Education_preview-btn {
+  border: 2px solid #6d0eb2;
+  color: #6d0eb2;
+  padding: 10px 25px;
+  font-family: "Poppins", sans-serif;
+  font-weight: 600;
+  border-radius: 25px;
+  font-size: 0.9rem;
+  cursor: pointer;
+  background: none;
+}
+
+.Education_next-btn {
+  background: #6d0eb2;
+  color: white;
+  padding: 10px 25px;
+  font-family: "Poppins", sans-serif;
+  font-weight: 600;
+  font-size: 0.9rem;
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+}
+
+/* Bottom Bar for Mobile */
+.Education_bottomBar {
+  display: none; /* Hidden by default, shown on mobile */
+}
+
+/*========= Second section start */
+/* Main Container */
+.Education_formContainer {
+  width: 100%;
+  margin: 0 auto;
+  padding: 40px 30px;
+}
+
+/* Left Content - Heading & Description */
+.Education_leftContent {
+  width: 100%;
+  margin-bottom: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  text-align: left;
+}
+
+/* Go Back Link */
+.Education_goBack {
+  font-size: 0.8rem;
+  color: blue;
+  font-family: "Poppins", sans-serif;
+  cursor: pointer;
+  text-decoration: underline;
+  margin-bottom: 10px;
+}
+
+/* Headings */
+.Education_formHeading {
+  font-family: "DM Serif Display", serif;
+  font-size: 1.8rem;
+  color: #6d0eb2;
+  margin-bottom: 5px;
+  font-weight: 400;
+}
+
+.Education_formSubHeading {
+  font-family: "Poppins", sans-serif;
+  color: #0f0f0f;
+  font-size: 0.8rem;
+  margin-bottom: 20px;
+}
+
+/* Form Layout */
+.Education_form {
+  width: 100%;
+}
+
+/* Each Row Contains 2 Fields */
+.Education_row {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  gap: 20px;
+  margin-bottom: 10px;
+}
+
+.Education_inputGroupDate {
+  width: 50%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.Education_inputGroupDate label {
+  font-size: 0.7rem;
+  font-weight: 600;
+  text-align: left;
+  font-family: "poppins", sans-serif;
+  color: #202020;
+  font-weight: 500;
+  margin-bottom: 5px;
+}
+
+.Education_inputGroupDate .optional {
+  font-size: 12px;
+  font-weight: normal;
+  color: grey;
+}
+
+/* Input Fields */
+.Education_inputGroupDate input {
+  padding: 12px;
+  color: #202124;
+  font-size: 0.8rem;
+  border: 1px solid #454545;
+  border-radius: 10px;
+  transition: border 0.3s ease-in-out;
+}
+
+.Education_inputGroup {
+  width: 50%;
+  display: flex;
+  flex-direction: column;
+}
+
+.Education_inputGroup label {
+  font-size: 0.7rem;
+  font-weight: 600;
+  text-align: left;
+  font-family: "poppins", sans-serif;
+  color: #343434;
+  font-weight: 500;
+  margin-bottom: 5px;
+}
+
+.Education_inputGroup .optional {
+  font-size: 12px;
+  font-weight: normal;
+  color: grey;
+}
+
+/* Input Fields */
+.Education_inputGroup input {
+  padding: 12px;
+  color: #343434;
+  font-size: 0.8rem;
+  border: 1px solid #454545;
+  border-radius: 10px;
+  transition: border 0.3s ease-in-out;
+}
+
+/* Honours, Start Date & End Date in One Row */
+.Education_row:last-child {
+  align-items: center;
+}
+
+.Education_honours {
+  flex-grow: 1.5;
+}
+
+.Education_dateContainer {
+  display: flex;
+  justify-content: space-between;
+  flex-grow: 1;
+  width: 50%;
+  gap: 20px;
+}
+
+.Education_dateRow {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.Education_dateRow input {
+  width: 80px;
+  text-align: left;
+}
+
+.Education_dateRow select,
+.Education_dateRow input[type="text"] {
+  flex: 1;
+  padding: 12px;
+  font-size: 0.8rem;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  outline: none;
+  color: #8f9193;
+  background-color: #fff;
+}
+
+.Education_dateRow select:focus,
+.Education_dateRow input[type="text"]:focus {
+  border-color: #007bff;
+  box-shadow: 0 0 0 2px rgba(0, 123, 255, 0.1);
+}
+
+/* Buttons */
+.Education_buttons {
+  display: flex;
+  width: 100%;
+  justify-content: flex-end;
+  gap: 15px;
+  margin-top: 30px;
+}
+
+.Education_preview-btn {
+  border: 2px solid #6d0eb2;
+  color: #6d0eb2;
+  padding: 10px 25px;
+  font-family: "Poppins", sans-serif;
+  font-weight: 600;
+  border-radius: 25px;
+  font-size: 0.9rem;
+  cursor: pointer;
+  background: none;
+}
+
+.Education_next-btn {
+  background: #6d0eb2;
+  color: white;
+  padding: 10px 25px;
+  font-family: "Poppins", sans-serif;
+  font-weight: 600;
+  font-size: 0.9rem;
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+}
+
+/* ======== Step 3: Education Summary with Left & Right Sections ========== */
+.EducationSummary_container {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  padding: 40px 30px;
+  gap: 40px;
+  box-sizing: border-box;
+}
+
+/* Left Section: Education Summary */
+.EducationSummary_left {
+  flex: 2;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.EducationSummary_heading {
+  font-family: "DM Serif Display", serif;
+  font-size: 1.8rem;
+  color: #6d0eb2;
+  margin-bottom: 10px;
+  font-weight: 400;
+}
+
+.education-summary-item {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  border: 1px solid #e0e0e0;
+  border-radius: 10px;
+  padding: 30px 20px;
+  margin-bottom: 5px;
+  background-color: #ffffff;
+  overflow: hidden;
+}
+
+.education-summary-item:hover {
+  cursor: pointer;
+  box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
+}
+
+/* ✅ Number at Top Left Corner */
+.education-summary-index {
+  position: absolute;
+  top: -6px;
+  left: -10px;
+  background-color: #6d0eb2;
+  color: #ffffff;
+  font-weight: bold;
+  font-size: 18px;
+  width: 40px;
+  height: 45px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 10px;
+  box-shadow: 0px 2px 6px rgba(0, 0, 0, 0.1);
+  border: 1px solid #6d0eb2;
+}
+
+.education-summary-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-left: 40px;
+}
+
+.education-summary-title {
+  flex-grow: 1;
+  font-size: 0.8rem;
+  font-weight: 600;
+  font-family: "Poppins", sans-serif;
+  color: #0f0f0f;
+}
+
+.edudetails {
+  display: flex;
+  flex-direction: column;
+}
+
+.edudetails {
+  font-size: 0.75rem;
+  font-family: "Poppins", sans-serif;
+  color: #7a7878;
+  margin-left: 40px;
+}
+
+/* ======== Updated Icon Section ========== */
+.EducationSummary_actionsContainer {
+  width: 100%;
+  align-items: center;
+  justify-content: flex-end;
+}
+
+.EducationSummary_actions {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+  justify-content: flex-end;
+  top: -20px;
+  position: relative;
+}
+
+.EducationSummary_edit,
+.EducationSummary_delete {
+  font-size: 20px;
+  cursor: pointer;
+  transition: transform 0.2s ease, color 0.2s ease;
+}
+
+.EducationSummary_edit:hover {
+  color: #1a73e8;
+  transform: scale(1.1);
+}
+
+.EducationSummary_delete:hover {
+  color: #f44336;
+  transform: scale(1.1);
+}
+
+.education-add-description {
+  margin-top: 10px;
+  color: #1a73e8;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.education-add-description:hover {
+  text-decoration: underline;
+}
+
+.Education_add-btn {
+  width: 100%;
+  border: 1px dashed #6d0eb2;
+  color: #6d0eb2;
+  padding: 12px;
+  border-radius: 8px;
+  background-color: transparent;
+  font-weight: 600;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.Education_add-btn:hover {
+  background-color: #f0f8ff;
+}
+
+.EducationSummary_footer {
+  display: flex;
+  justify-content: flex-start;
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.Education_preview-btn,
+.Education_next-btn {
+  padding: 12px 35px;
+  border-radius: 50px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  border: none;
+}
+
+.Education_preview-btn {
+  border: 1px solid #6d0eb2;
+  background-color: white;
+  color: #6d0eb2;
+}
+
+.Education_preview-btn:hover {
+  background-color: #e8f0fe;
+}
+
+.Education_next-btn {
+  background-color: #6d0eb2;
+  color: white;
+}
+
+.Education_next-btn:hover {
+  background-color: #4b0a79;
+}
+
+/* Bottom Bar for Education Summary on Mobile */
+.EducationSummary_bottomBar {
+  display: none; /* Hidden by default, shown on mobile */
+}
+
+.EducationSummary_bottomBarBtn {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  font-weight: 500;
+  cursor: pointer;
+  font-family: "Poppins", sans-serif;
+}
+
+/* Right Section: Preview */
+.EducationSummary_right {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 10px;
+}
+
+.Education_template-preview {
+  text-align: center;
+}
+
+.Education_template-preview img {
+  width: 100%;
+  max-width: 250px;
+  border: 1px solid #ddd;
+  border-radius: 20px;
+  margin-bottom: 10px;
+  max-width: 250px;
+  border-radius: 10px;
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.5);
+}
+
+.Education_template-preview p {
+  text-align: center;
+}
+
+.Education_template-preview p:hover {
+  text-decoration: underline;
+}
+
+/* ========== Responsive Styles ========== */
+
+@media (max-width: 1024px) {
+  .EducationIntro {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .EducationIntroLeft,
+  .EducationIntroRight {
+    width: 100%;
+  }
+
+  .Education_row {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .Education_inputGroup {
+    width: 100%;
+  }
+
+  .EducationSummary_container {
+    flex-direction: column;
+  }
+
+  .EducationIntroRight {
+    display: none;
+  }
+
+  .EducationSummary_left,
+  .EducationSummary_right {
+    width: 100%;
+  }
+
+  .EducationSummary_right {
+    display: none;
+  }
+
+  .education-summary-header {
+    flex-direction: column;
+    align-items: flex-start;
+    margin-left: 0;
+  }
+
+  .education-summary-title,
+  .edudetails {
+    margin-left: 0;
+  }
+
+  .Education_add-btn {
+    width: 100%;
+  }
+
+  .Education_template-preview img {
+    width: 100%;
+    max-width: 100%;
+  }
+
+  .Education_buttons,
+  .EducationSummary_footer {
+    justify-content: center;
+  }
+
+  /* Hide bottom bars on larger screens */
+  .Education_bottomBar,
+  .EducationSummary_bottomBar {
+    display: none;
+  }
+}
+
+@media (max-width: 768px) {
+  .Education_container {
+    margin-bottom: 50px;
+  }
+
+  .EducationIntroContainer {
+    padding: 10px 10px;
+  }
+
+  .Education_formContainer {
+    padding: 10px 10px;
+  }
+
+  .EducationSummary_container {
+    padding: 10px 10px;
+  }
+
+  .Education_dateContainer {
+    width: 100%;
+    flex-direction: row;
+    justify-content: space-between;
+    gap: 10px;
+    margin-bottom: 20px;
+  }
+
+  .Education_dateRow {
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+
+  .Education_dateRow input {
+    width: 70px;
+    text-align: left;
+  }
+
+  .Education_heading,
+  .Education_formHeading,
+  .EducationSummary_heading {
+    font-size: 1.5rem;
+  }
+
+  .Education_subHeading,
+  .Education_formSubHeading {
+    font-size: 1rem;
+  }
+
+  .Education_description,
+  .Education_formSubHeading,
+  .education-summary-title,
+  .edudetails {
+    font-size: 0.75rem;
+  }
+
+  .Education_next-btn,
+  .Education_preview-btn {
+    font-size: 0.8rem;
+    padding: 8px 20px;
+  }
+
+  .education-summary-index {
+    width: 30px;
+    height: 35px;
+    font-size: 14px;
+  }
+
+  .education-summary-header {
+    margin-left: 30px;
+  }
+
+  .edudetails {
+    margin-left: 30px;
+  }
+
+  /* Hide Labels on Mobile for Education Form */
+  .Education_inputGroup label,
+  .Education_inputGroupDate label {
+    display: none;
+  }
+
+  /* Adjust Input Fields for Mobile */
+  .Education_inputGroup input,
+  .Education_inputGroupDate input,
+  .Education_dateRow select,
+  .Education_dateRow input[type="text"] {
+    font-size: 0.65rem;
+    padding: 10px;
+  }
+
+  /* Hide Original Buttons on Mobile */
+  .Education_buttons {
+    display: none;
+  }
+
+  /* Show and Style Bottom Bar on Mobile for Introduction and Education Form */
+  .Education_bottomBar {
+    display: flex;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background: #ffffff;
+    border-top: 1px solid #e0e0e0;
+    padding: 10px;
+    box-shadow: 0px -2px 5px rgba(0, 0, 0, 0.1);
+    z-index: 1000;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .Education_bottomBarBtn {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 20px;
+    font-size: 0.85rem;
+    font-weight: 500;
+    cursor: pointer;
+    font-family: "Poppins", sans-serif;
+  }
+
+  .Education_nextBtnMobile {
+    background: #6d0eb2;
+    color: #ffffff;
+  }
+
+  /* Hide Original Buttons on Mobile for Education Summary */
+  .EducationSummary_footer {
+    display: none;
+  }
+
+  /* Show and Style Bottom Bar on Mobile for Education Summary */
+  .EducationSummary_bottomBar {
+    display: flex;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background: #ffffff;
+    border-top: 1px solid #e0e0e0;
+    padding: 10px;
+    box-shadow: 0px -2px 5px rgba(0, 0, 0, 0.1);
+    z-index: 1000;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .EducationSummary_bottomBarBtn {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 20px;
+    font-size: 0.85rem;
+    font-weight: 500;
+    cursor: pointer;
+    font-family: "Poppins", sans-serif;
+  }
+
+  .Education_nextBtnMobile {
+    background: #6d0eb2;
+    color: #ffffff;
+  }
+}
+
+
+.EducationSummary_moveUp,
+.EducationSummary_moveDown {
+  cursor: pointer;
+  font-size: 16px;
+  background: none;
+  border: 1px solid #6d0eb2;
+  color: #6d0eb2;
+  padding: 2px 6px;
+  border-radius: 3px;
+  margin-left: 5px;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+.EducationSummary_moveUp:hover,
+.EducationSummary_moveDown:hover {
+  background: #6d0eb2;
+  color: white;
+}
+
+.EducationSummary_moveUp:disabled,
+.EducationSummary_moveDown:disabled {
+  cursor: not-allowed;
+  opacity: 0.5;
+  pointer-events: none;
+}

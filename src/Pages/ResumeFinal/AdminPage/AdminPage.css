@@ -1,0 +1,273 @@
+/* Main Container */
+.Admin_myAccount-overview-container {
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+/* Header */
+.Admin_myAccount-overview-header {
+  width: 100%;
+  background-color: rgb(82, 14, 179);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 8vh;
+  z-index: 1000;
+}
+
+.Admin_myAccount-overview-headertext {
+  color: white;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 1.8rem;
+  font-family: "DM Serif Display", serif;
+  font-weight: 500;
+  padding: 0 20px;
+}
+
+.Admin_myAccount-overview-headertext img {
+  height: 20px;
+  width: 160px;
+}
+
+.menu-icon {
+  visibility: hidden;
+}
+
+.menu-icon svg {
+  color: #ffffff;
+  cursor: pointer;
+}
+
+/* Body Content */
+.Admin_myAccount-overview-body-container {
+  display: flex;
+  width: 100%;
+  margin-top: 8vh;
+  height: calc(100vh - 8vh);
+  background-color: #ffffff;
+  position: fixed;
+  left: 0;
+}
+
+/* Sidebar */
+.Admin_myAccount-overview-sidebar {
+  width: 15%;
+  min-width: 200px;
+  height: 100%;
+  background-color: white;
+  border-right: 1px solid #a07373;
+  padding: 20px;
+box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+  position: fixed;
+  top: 8vh;
+  left: 0;
+  overflow-y: auto;
+}
+
+.sidebar-close {
+  display: none;
+}
+
+/* Center Section */
+.Admin_myAccount-overview-center-content {
+  width: 85%;
+ height: 100%;
+  padding: 20px 60px;
+  flex-direction: column;
+  position: fixed;
+  top: 8vh; 
+  left: 15%; 
+  overflow-y: hidden; 
+  padding-bottom: 20vh;
+  scrollbar-width: thin; 
+  scrollbar-color: gray transparent; 
+}
+
+.Admin_myAccount-overview-center-content h2 {
+  font-size: 1.8rem;
+  font-family: "Poppins", sans-serif;
+  color: #111;
+}
+
+/* Account Settings Box */
+.Admin_account-settings {
+  padding: 20px 0;
+  border-radius: 10px;
+  /* margin-bottom: 30px; */
+  display: flex;
+  align-items: flex-start;
+  flex-direction: column;
+  gap: 25px;
+}
+.Admin_accountsettingtext {
+  /* background: #000; */
+  width: 100%;
+  padding-bottom: 2px;
+  border-bottom: 1px solid #808080;
+}
+.Admin_accountsettingtext p {
+  font-size: 0.95rem;
+  width: 100%;
+  font-weight: 400;
+  color: #202120;
+}
+.Admin_account-info {
+  display: flex;
+  gap: 55px;
+  align-items: flex-start;
+}
+.Admin_account-settings .account-avatar {
+  width: 70px;
+  height: 70px;
+  background-color: #6d0eb2;
+  border-radius: 50%;
+  color: white;
+  font-size: 1.5rem;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Right side text */
+.Admin_account-settings .account-details {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.Admin_delete-account {
+  background: none;
+  color: #9d00ff;
+  border: none;
+  font-size: 0.9rem;
+  margin-top: 5px;
+  padding: 0;
+  cursor: pointer;
+  text-decoration: underline;
+  align-self: flex-start;
+}
+
+/* Login Settings */
+.Admin_login-settings {
+  padding: 30px 0;
+  border-radius: 10px;
+}
+.Admin_login_name {
+  width: 100%;
+  padding-bottom: 2px;
+  border-bottom: 1px solid #808080;
+}
+
+.Admin_login-email {
+  display: flex;
+  flex-direction: column;
+  margin-top: 20px;
+  margin-bottom: 20px;
+}
+.Admin_login-emailtext{
+ font-size: 0.86rem;
+  font-weight: 400;
+  color: #3f3f3f;
+}
+.Admin_login-emailvalue {
+  background: #f3f3f3;
+  padding: 8px 10px;
+  border-radius: 4px;
+  display: inline-block;
+  color: #777;
+  font-size: 0.83rem;
+  width: fit-content;
+  border: 1px solid rgb(201, 190, 190);
+}
+.Admin_login-options {
+  margin-top: 10px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+}
+.Admin_login-options p{
+    font-size: 0.76rem;
+    font-weight: 400;
+    color: #6e6d6d;
+}
+.Admin_account-details {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.Admin_usernamemain {
+  display: flex;
+  align-items: center;
+  flex-direction: row;
+  gap: 50px;
+}
+
+.Admin_label {
+  font-weight: 400;
+  color: #3f3f3f;
+  font-size: 0.86rem;
+}
+
+.Admin_value {
+  font-size: 0.86rem;
+  font-weight: 400;
+  color: #3f3f3f;
+}
+
+.Admin_create-password {
+  background-color: transparent;
+  color: #6d0eb2;
+  border: 1px solid #6d0eb2;
+  padding: 8px 16px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+/* Mobile-specific styles */
+@media (max-width: 768px) {
+  .Admin_myAccount-overview-container {
+    overflow: auto;
+  }
+
+  .menu-icon {
+    visibility: visible;
+  }
+
+  .Admin_myAccount-overview-sidebar {
+    position: fixed;
+    top: 0;
+    right: 0;
+    width: 100vw;
+    height: 100vh;
+    transform: translateX(-100%);
+    transition: transform 0.3s ease-in-out;
+    z-index: 2000;
+  }
+
+  .Admin_myAccount-overview-sidebar.open {
+    transform: translateY(0);
+  }
+
+  .sidebar-close {
+    display: block;
+    float: right;
+  }
+
+  .Admin_myAccount-overview-center-content {
+    width: 100%;
+    left: 0;
+    padding: 20px;
+  }
+}

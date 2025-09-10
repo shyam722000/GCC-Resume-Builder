@@ -1,0 +1,12 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Your existing reset can stay here */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+
